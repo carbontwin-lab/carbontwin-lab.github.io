@@ -10,8 +10,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("ct-intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("no-intro")}catch(e){}</script>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <div class="intro-in">
+    <svg viewBox="0 0 440 440" class="intro-mark">
+      <path class="arc" d="M220 80 A140 140 0 0 0 220 360" fill="none" stroke="#fff" stroke-width="46"/>
+      <g class="px"></g>
+      <circle class="core" cx="220" cy="220" r="34" fill="#14A098"/>
+    </svg>
+    <div class="intro-word">CarbonTwin<span> Lab</span></div>
+    <div class="intro-tag">industrial carbon intelligence</div>
+  </div>
+</div>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>CarbonTwin Lab</span></a>
   <nav class="nav" aria-label="Main">
@@ -25,7 +37,7 @@
 </div></header>
 
 <main>
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="hero-bg" aria-hidden="true"></div><div class="wrap">
   <div>
     <h1 data-i="hero_h">Industrial carbon intelligence</h1>
     <p data-i="hero_p">We build the indices, models and tools that tell process plants how carbon-intensive their products really are, how they compare with producers worldwide, and which measures cut emissions at the lowest cost.</p>
@@ -35,18 +47,18 @@
     <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a5878"/><stop offset="1" stop-color="#0F3D5E"/></linearGradient></defs>
     <circle cx="220" cy="220" r="205" fill="url(#g)"/>
     <circle cx="220" cy="220" r="205" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
-    <path d="M220 80 A140 140 0 0 0 220 360" fill="none" stroke="#fff" stroke-width="46"/>
-    <g id="px"></g>
-    <circle cx="220" cy="220" r="34" fill="#14A098"/>
-    <g stroke="#7FE0D6" stroke-width="1.5" opacity=".35" fill="none"><path d="M60 220h70"/><path d="M310 220h70"/><path d="M220 60v40"/><path d="M220 340v40"/></g>
+    <path class="arc" d="M220 80 A140 140 0 0 0 220 360" fill="none" stroke="#fff" stroke-width="46"/>
+    <g class="px float"></g>
+    <circle class="core" cx="220" cy="220" r="34" fill="#14A098"/>
+    <g class="flow" stroke="#7FE0D6" stroke-width="1.5" opacity=".45" fill="none"><path d="M60 220h70"/><path d="M310 220h70"/><path d="M220 60v40"/><path d="M220 340v40"/></g>
   </svg>
 </div></section>
 
 <section class="band" id="approach"><div class="wrap">
-  <div class="kicker" data-i="ap_k">Approach</div>
-  <h2 data-i="ap_h">From plant data to decisions you can defend</h2>
-  <p class="lead" data-i="ap_p">A carbon twin follows a plant's emissions through its supply chain, measures them against the world, and tests what would change them.</p>
-  <div class="grid">
+  <div class="kicker reveal" data-i="ap_k">Approach</div>
+  <h2 class="reveal" data-i="ap_h">From plant data to decisions you can defend</h2>
+  <p class="lead reveal" data-i="ap_p">A carbon twin follows a plant's emissions through its supply chain, measures them against the world, and tests what would change them.</p>
+  <div class="grid stagger">
     <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3 data-i="m1_h">Monitor</h3><p data-i="m1_p">Stage-by-stage carbon intensity from plant activity data, updated as new months arrive.</p></div>
     <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/></svg></div><h3 data-i="m2_h">Predict</h3><p data-i="m2_p">Scenarios with uncertainty: gas supply, renewable power, efficiency, capture and markets.</p></div>
     <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><rect x="4" y="12" width="4" height="8"/><rect x="10" y="8" width="4" height="12"/><rect x="16" y="4" width="4" height="16"/></svg></div><h3 data-i="m3_h">Optimise</h3><p data-i="m3_p">Abatement options ranked by tonnes avoided and cost, combined into credible pathways.</p></div>
@@ -55,7 +67,7 @@
 </div></section>
 
 <section class="band alt" id="cipher"><div class="wrap two">
-  <div>
+  <div class="reveal">
     <span class="tag" data-i="ci_tag">Flagship method</span>
     <h2 data-i="ci_h">CIPHER: a carbon-intensity index for petrochemical products</h2>
     <p class="lead" data-i="ci_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. CIPHER rates a plant's product against a harmonised global sample of the same product, with uncertainty built in, and gives it a class from A to G.</p>
@@ -67,7 +79,7 @@
     </ul>
     <div class="cta"><a class="btn primary" href="cipher.html" data-i="ci_b">How CIPHER works</a></div>
   </div>
-  <div class="ladder" aria-label="Classes A to G">
+  <div class="ladder reveal" aria-label="Classes A to G">
     <div class="rung"><b style="background:#1a9641;width:38%">A</b><span data-i="cl_a">best 10% of producers</span></div>
     <div class="rung"><b style="background:#5bb450;width:45%">B</b></div>
     <div class="rung"><b style="background:#a6d96a;width:52%">C</b></div>
@@ -80,8 +92,8 @@
 
 <section class="band" id="tools"><div class="wrap">
   <div class="kicker" data-i="to_k">Tools</div>
-  <h2 data-i="to_h">What we are building</h2>
-  <div class="grid">
+  <h2 class="reveal" data-i="to_h">What we are building</h2>
+  <div class="grid stagger">
     <div class="card"><span class="tag" data-i="t1_s">Release with the paper</span><h3 data-i="t1_h">CIPHER Python package</h3><p data-i="t1_p">Open-source engine for the index: inventories, Monte Carlo uncertainty, co-product rules, benchmarks and classes. Code under MIT, data under CC BY 4.0.</p></div>
     <div class="card"><span class="tag" data-i="t2_s">Pilot</span><h3 data-i="t2_h">CarbonTwin app</h3><p data-i="t2_p">A bilingual decision dashboard for plant and commercial managers: monitoring, scenarios, abatement options and evidence reports.</p></div>
     <div class="card"><span class="tag" data-i="t3_s">Studies</span><h3 data-i="t3_h">LCA and exergy assessments</h3><p data-i="t3_p">Plant-level life cycle and exergy analyses that locate where carbon and useful energy are lost, and what to fix first.</p></div>
@@ -99,15 +111,28 @@
   </div>
 </div></section>
 
-<section class="band" id="team"><div class="wrap two">
-  <div>
-    <div class="kicker" data-i="te_k">Team</div>
-    <h2 data-i="te_h">Pouria Mohammad Javaheri</h2>
-    <p class="lead" data-i="te_r">Founder and lead researcher</p>
-  </div>
-  <div>
-    <p data-i="te_p">Researcher in carbon footprint modelling of petrochemical supply chains, with work in life cycle assessment, exergy analysis, Monte Carlo uncertainty, machine learning and multi-objective optimisation of energy and waste systems. Consultant to industry and public bodies on carbon management.</p>
-    <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://scholar.google.com/citations?user=QB3zin8AAAAJ">Google Scholar</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
+<section class="band" id="team"><div class="wrap">
+  <div class="kicker" data-i="te_k">Team</div>
+  <h2 class="reveal" data-i="te_title">The people behind CarbonTwin</h2>
+  <div class="people stagger">
+    <article class="person">
+      <img src="assets/pouria.jpg" alt="Dr. Pouria Javaheri" width="160" height="160">
+      <div>
+        <h3 data-i="te_h">Dr. Pouria Javaheri</h3>
+        <div class="role" data-i="te_r">Founder and lead researcher</div>
+        <p data-i="te_p">Researcher in carbon footprint modelling of petrochemical supply chains, with work in life cycle assessment, exergy analysis, Monte Carlo uncertainty, machine learning and multi-objective optimisation of energy and waste systems. Consultant to industry and public bodies on carbon management.</p>
+        <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://scholar.google.com/citations?user=QB3zin8AAAAJ">Google Scholar</a><a href="https://github.com/pouriajavaheri">GitHub</a></div>
+      </div>
+    </article>
+    <article class="person">
+      <img src="assets/kardar.jpg" alt="Dr. Saeid Kardar" width="160" height="160">
+      <div>
+        <h3 data-i="sk_h">Dr. Saeid Kardar</h3>
+        <div class="role" data-i="sk_r">Co-founder</div>
+        <p data-i="sk_p">Environmental engineer (PhD) and executive in industry, environment and sustainable development, and co-founder of Carbon Futures Academy. His work covers environmental technologies, carbon management, industrial sustainability and emission reduction in energy-intensive and petrochemical industries.</p>
+        <div class="links"><a href="https://ca.linkedin.com/in/saeid-kardar-920159296">LinkedIn</a><a href="https://scholar.google.com/citations?user=vzKfj0YAAAAJ">Google Scholar</a></div>
+      </div>
+    </article>
   </div>
 </div></section>
 </main>
@@ -118,16 +143,6 @@
 </div></footer>
 
 <script src="assets/i18n.js"></script>
-<script>
-{
-  const g = document.getElementById('px'); let h = '';
-  for (let i = 0; i < 9; i++) {
-    const a = (-90 + 180 * (i + 0.5) / 9) * Math.PI / 180, s = 40 - 2.8 * i;
-    const x = 220 + 140 * Math.cos(a), y = 220 + 140 * Math.sin(a);
-    h += `<rect x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="5" fill="${i < 5 ? '#7FE0D6' : '#14A098'}"/>`;
-  }
-  g.innerHTML = h;
-}
-</script>
+<script src="assets/motion.js"></script>
 </body>
 </html>
