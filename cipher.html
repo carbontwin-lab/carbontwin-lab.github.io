@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CIPHER index — CarbonTwin Lab</title>
+<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonTwin Lab. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes and the release plan for code and data. Bilingual English and Persian.">
+<meta name="description" content="CIPHER — Carbon Intensity of Petrochemicals: Harmonised, Exergy-based, Risk-adjusted. Method overview.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>CarbonTwin Lab</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html#approach" data-i="nav_approach">Approach</a>
+    <a href="cipher.html" aria-current="page" data-i="nav_cipher">CIPHER index</a>
+    <a href="index.html#tools" data-i="nav_tools">Tools</a>
+    <a href="index.html#team" data-i="nav_team">Team</a>
+    <a href="#contact" data-i="nav_contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fa" aria-pressed="false">فا</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
+  <div>
+    <span class="tag" style="background:rgba(255,255,255,.12);color:#7FE0D6" data-i="cp_tag">Method · paper in preparation</span>
+    <h1 data-i="cp_h">CIPHER</h1>
+    <p data-i="cp_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. One number per product and plant that can be compared across countries, with its uncertainty stated, and a class from A to G.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div><div class="kicker" data-i="q_k">The question</div><h2 data-i="q_h">How carbon-intensive is this product, compared with the world?</h2></div>
+  <p class="lead" data-i="q_p">Carbon footprints of the same product differ with the boundary, the energy system, the treatment of co-products and the quality of the data. CIPHER fixes each of these choices, so that a tonne of ammonia, urea or methanol from one plant can be set fairly against producers elsewhere.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="kicker" data-i="s_k">How it works</div>
+  <h2 data-i="s_h">Six steps from inventory to class</h2>
+  <div class="steps">
+    <div class="step"><h3 data-i="s1_h">Inventory</h3><p data-i="s1_p">Plant inputs and emissions per kg of product, cradle to gate, from process data and life cycle databases (IPCC AR6 GWP100).</p></div>
+    <div class="step"><h3 data-i="s2_h">Energy-mix term</h3><p data-i="s2_p">Every energy input evaluated with national and with global reference factors, to separate the plant from its country's grid and gas supply.</p></div>
+    <div class="step"><h3 data-i="s3_h">Co-products</h3><p data-i="s3_p">Steam and other co-products of integrated complexes shared out by exergy, with system expansion and no allocation as checks.</p></div>
+    <div class="step"><h3 data-i="s4_h">Uncertainty</h3><p data-i="s4_p">Data-quality scores turned into probability distributions; a Monte Carlo simulation gives the range of each result.</p></div>
+    <div class="step"><h3 data-i="s5_h">Global benchmark</h3><p data-i="s5_p">A harmonised sample of commercial producers of the same product, one value per study, from databases and the literature.</p></div>
+    <div class="step"><h3 data-i="s6_h">Class and composite</h3><p data-i="s6_p">The plant's percentile sets its class from A to G; a composite index adds renewable share, carbon retention and exergy efficiency.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <div class="kicker" data-i="r_k">Risk-adjusted value</div>
+    <h2 data-i="r_h">Poorly documented plants pay a penalty</h2>
+    <p class="lead" data-i="r_p">The ranking value is the median of the simulated intensity plus a share of its upper spread. Measured data narrow the spread and lower the value; guesses widen it. This mirrors how border-adjustment schemes treat default values.</p>
+  </div>
+  <div>
+    <div class="eq">CI = Σ<sub>k</sub> E<sub>k</sub>·EF<sub>k,r</sub> + Σ<sub>j</sub> A<sub>j</sub>·EF<sub>j</sub><br>CI<sub>U</sub> = P50(CI) + λ · [P95(CI) − P50(CI)],&nbsp; λ = 0.5</div>
+    <p class="note" data-i="r_n">E: energy carriers per kg product; EF: their emission factors in region r; A: other activities (direct emissions, chemicals, catalysts).</p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="kicker" data-i="c_k">Integrated complexes</div>
+  <h2 data-i="c_h">Three ways to treat a co-product</h2>
+  <div class="methods">
+    <div class="card"><span class="tag">A</span><h3 data-i="c1_h">No allocation</h3><p data-i="c1_p">All burden stays with the main product. An upper bound.</p></div>
+    <div class="card"><span class="tag">B</span><h3 data-i="c2_h">Exergy allocation</h3><p data-i="c2_p">Burden shared by the work potential of each output. The central case.</p></div>
+    <div class="card"><span class="tag">C</span><h3 data-i="c3_h">System expansion</h3><p data-i="c3_p">The main product is credited with what the co-product replaces. A check.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div><div class="kicker" data-i="rel_k">Release</div><h2 data-i="rel_h">Open code, protected plant data</h2></div>
+  <div>
+    <ul class="ticks">
+      <li data-i="rel_1">The method paper is in preparation; results will be published there first.</li>
+      <li data-i="rel_2">The Python package and benchmark data will be released with the paper, code under MIT and data under CC BY 4.0, with a citable DOI.</li>
+      <li data-i="rel_3">Plant-level data stay confidential and are shared only with the operators' permission.</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot" id="contact"><div class="wrap">
+  <div><strong style="color:#fff" data-i="co_h">Work with us</strong><div data-i="co_p">For collaborations, pilots and data partnerships, write to us on LinkedIn.</div></div>
+  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a><span>© 2026 CarbonTwin Lab</span></div>
+</div></footer>
+<script src="assets/i18n.js"></script>
+</body>
+</html>

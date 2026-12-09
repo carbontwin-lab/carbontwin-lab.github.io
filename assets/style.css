@@ -1,0 +1,78 @@
+/* VOICE: calm, exact, industrial — an engineering firm's site, not a startup splash.
+   IDEA: the physical plant and its digital twin — a solid ring that dissolves into data.
+   PICTURE: the CarbonTwin mark drawn large, with plant-to-model flow lines.
+   COLOUR and TYPE: deep petrol #0F3D5E, teal #14A098, mint #7FE0D6 on white; Inter / Vazirmatn.
+   LAYOUT: dark hero band, white content bands, one dark closing band. */
+:root{color-scheme:light dark;--deep:#0F3D5E;--teal:#14A098;--mint:#7FE0D6;--bg:light-dark(#ffffff,#0b1820);--alt:light-dark(#f3f7f9,#102430);--ink:light-dark(#10202b,#e6eef2);--mute:light-dark(#526370,#93a6b2);--line:light-dark(#dde5eb,#24343f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Vazirmatn,system-ui,sans-serif;overflow-x:clip}
+html[lang=fa] body{font-family:Vazirmatn,Inter,system-ui,sans-serif;line-height:1.85}
+a{color:var(--teal)}
+h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,36px);color:light-dark(var(--deep),#fff)}
+h3{font-size:19px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(48px,7vw,96px) 0}
+.alt{background:var(--alt)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch}
+.kicker{color:var(--teal);font-weight:600;font-size:15px;margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap}
+.brand img{width:34px;height:34px;border-radius:7px}
+.nav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+.nav a{color:#d6e6ee;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+.nav a:hover,.nav a[aria-current=page]{background:rgba(255,255,255,.1);color:#fff}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:8px 14px;min-height:40px;cursor:pointer;font:inherit;font-size:14px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--deep);font-weight:700}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+@media(max-width:760px){.nav{order:3;width:100%;margin:0 0 8px;overflow-x:auto;flex-wrap:nowrap}.nav a{flex:none}}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;padding:clamp(44px,7vw,100px) 0 clamp(52px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.01em}
+.hero p{color:#c9dbe5;font-size:clamp(17px,1.7vw,20px);max-width:56ch;margin:18px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--teal);color:#fff}.btn.ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.hero svg{width:100%;height:auto;max-width:440px;justify-self:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:300px;order:-1}}
+
+/* grids and cards */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:34px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px}
+.alt .card{background:light-dark(#fff,#0b1820)}
+.card .ic{width:44px;height:44px;border-radius:10px;background:light-dark(#e3f4f2,#13343a);display:grid;place-items:center;margin-bottom:14px}
+.card p{margin:8px 0 0;color:var(--mute);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:light-dark(#e3f4f2,#13343a);color:light-dark(#0b6e67,var(--mint));margin-bottom:10px}
+ul.ticks{list-style:none;padding:0;margin:18px 0 0}
+ul.ticks li{padding-inline-start:28px;position:relative;margin:10px 0}
+ul.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:12px;height:12px;border-radius:3px;background:var(--teal)}
+
+/* steps and ladder (CIPHER page) */
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:30px}
+.step{border-inline-start:4px solid var(--teal);padding:6px 0 6px 18px;padding-inline:18px 0}
+.step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--teal)}
+.step p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.eq{font:500 clamp(15px,1.8vw,19px)/1.6 "Cambria Math","STIX Two Math",Georgia,serif;background:var(--alt);border-radius:12px;padding:18px 22px;margin:22px 0;direction:ltr;text-align:left;overflow-x:auto}
+.ladder{display:grid;gap:7px;margin-top:24px;direction:ltr}
+.rung{display:flex;align-items:center;gap:12px}
+.rung b{display:flex;align-items:center;height:34px;color:#fff;padding:0 12px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);font-size:16px}
+.rung span{font-size:14px;color:var(--mute);white-space:nowrap}
+.note{font-size:14px;color:var(--mute)}
+.methods{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:24px}
+
+/* footer */
+.foot{background:var(--deep);color:#c9dbe5;padding:44px 0;font-size:15px}
+.foot .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.foot a{color:#fff}
+.links{display:flex;gap:16px;flex-wrap:wrap}
