@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CIPHER index — CarbonTwin Lab</title>
-<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonTwin Lab. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes and the release plan for code and data. Bilingual English and Persian.">
+<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonTwin Lab. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes, robustness tests, decarbonisation scenarios, machine-learning models and the release plan for code and data. Bilingual English and Persian.">
 <meta name="description" content="CIPHER — Carbon Intensity of Petrochemicals: Harmonised, Exergy-based, Risk-adjusted. Method overview.">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,6 +75,47 @@
 </div></section>
 
 <section class="band"><div class="wrap two">
+  <div>
+    <div class="kicker" data-i="ro_k">Robustness</div>
+    <h2 data-i="ro_h">A class you can defend</h2>
+    <p class="lead" data-i="ro_p">Before a class is reported, CIPHER tests how easily it could change. The same tests are run for every plant and every version of the index.</p>
+  </div>
+  <ul class="ticks">
+    <li data-i="ro_1">Global sensitivity (Sobol and Morris) shows which inputs drive the result: gas supply, direct emissions, co-product rule or the risk weight.</li>
+    <li data-i="ro_2">A grid of methodological choices recomputes the class under every combination of allocation, risk weight and energy factors.</li>
+    <li data-i="ro_3">Stochastic multicriteria acceptability analysis turns the uncertainty into a probability for each class, so a plant near a class boundary is shown as such.</li>
+    <li data-i="ro_4">Leave-one-out tests remove each benchmark producer in turn to check that no single study decides the class.</li>
+  </ul>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="kicker" data-i="sc_k">Scenarios</div>
+  <h2 data-i="sc_h">Pathways to 2050, measure by measure</h2>
+  <p class="lead" data-i="sc_p">CIPHER is also a planning tool. Seven decarbonisation levers are added to the plant model, each as a share of activity, and combined into pathways. Every pathway is run through the same Monte Carlo and classification as today's plant.</p>
+  <div class="steps">
+    <div class="step"><h3 data-i="sc1_h">Efficiency and renewable power</h3><p data-i="sc1_p">Energy efficiency; a cleaner national grid and dedicated solar and wind supply, including rooftop PV.</p></div>
+    <div class="step"><h3 data-i="sc2_h">Renewable heat and hydrogen</h3><p data-i="sc2_p">Electric or renewable steam; electrolytic hydrogen for ammonia and e-methanol.</p></div>
+    <div class="step"><h3 data-i="sc3_h">Carbon capture, biomass and methane</h3><p data-i="sc3_p">Capture of process and flue-gas CO2 with a mass balance between ammonia and urea; biomass co-feed; cuts in upstream methane leakage.</p></div>
+  </div>
+  <div class="methods" style="margin-top:28px">
+    <div class="card"><span class="tag">2025 · 2030</span><h3 data-i="pw1_h">Baseline and national policy</h3><p data-i="pw1_p">Today's plant, then the measures already in national plans: no-regret efficiency, methane and grid steps.</p></div>
+    <div class="card"><span class="tag">2040</span><h3 data-i="pw2_h">Retrofit</h3><p data-i="pw2_p">Capture, renewable steam and a first share of green hydrogen on existing units.</p></div>
+    <div class="card"><span class="tag">2050</span><h3 data-i="pw3_h">Renewable-led</h3><p data-i="pw3_p">Large solar and wind supply, majority green hydrogen and deep capture.</p></div>
+  </div>
+  <p class="note" data-i="sc_n">Outputs: the change in carbon intensity and class, the marginal effect of each lever (Shapley values and one-at-a-time tests), a phased roadmap, and the mitigation potential of each measure. Co-products are treated by exergy allocation, with system expansion as a check.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="kicker" data-i="ml_k">Machine learning</div>
+  <h2 data-i="ml_h">Fast answers, checked against the literature</h2>
+  <div class="methods">
+    <div class="card"><span class="tag" data-i="ml1_t">Surrogate</span><h3 data-i="ml1_h">Instant scenarios</h3><p data-i="ml1_p">A hybrid model pairs the exact lever equations with a Gaussian process trained on the full Monte Carlo. It returns the median, the upper percentile and the class of any lever setting in a fraction of a second, so the app can explore pathways live.</p></div>
+    <div class="card"><span class="tag" data-i="ml2_t">Literature model</span><h3 data-i="ml2_h">What the published evidence predicts</h3><p data-i="ml2_p">A second model is trained on carbon intensities harmonised from 72 peer-reviewed studies of ammonia, urea and methanol (183 cases, 2016–2026). It predicts a plant's intensity from its route, power source and capture, and tests a plant's own result against the literature.</p></div>
+    <div class="card"><span class="tag" data-i="ml3_t">Validation</span><h3 data-i="ml3_h">Tested on unseen data</h3><p data-i="ml3_p">The surrogate is scored on scenarios it was not trained on; the literature model on whole studies held out one at a time. Simple, interpretable models are preferred where they predict as well as neural networks.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
   <div><div class="kicker" data-i="rel_k">Release</div><h2 data-i="rel_h">Open code, protected plant data</h2></div>
   <div>
     <ul class="ticks">
