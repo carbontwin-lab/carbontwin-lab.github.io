@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" font-family="Inter,Vazirmatn,system-ui,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17587c"/><stop offset="1" stop-color="#0b3049"/></linearGradient>
+<pattern id="gr" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+<linearGradient id="tm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14A098"/><stop offset="1" stop-color="#7FE0D6"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7FE0D6"/></marker></defs>
+<rect width="360" height="160" rx="18" fill="url(#bg)"/><rect width="360" height="160" rx="18" fill="url(#gr)"/>
+<path d="M30 40C120 40 120 60 190 60V100C120 100 120 124 30 124z" fill="#14A098" opacity=".55"/><rect x="190" y="52" width="36" height="56" rx="4" fill="#fff" opacity=".9"/><path d="M226 56C280 56 280 30 330 30V60C280 60 280 72 226 72z" fill="#7FE0D6" opacity=".85"/><path d="M226 74C280 74 280 96 330 96V108C280 108 280 88 226 88z" fill="#fdae61" opacity=".85"/><path d="M226 90C270 90 280 130 330 136V146C270 140 262 104 226 104z" fill="#f46d43" opacity=".7"/><text x="208" y="86" fill="#0b3049" font-size="14" font-weight="800" text-anchor="middle">Ex</text>
+</svg>
