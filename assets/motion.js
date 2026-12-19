@@ -1,6 +1,5 @@
-// CarbonTwin Lab: logo pixels, opening transition, scroll reveals, card tilt, lazy 3D.
+// CarbonTwin Lab: logo pixels, opening transition, scroll reveals.
 (() => {
-  const here = document.currentScript && document.currentScript.src;
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -38,33 +37,10 @@
 
   // 3. Header shadow after scrolling
   const top = document.querySelector('.top');
-  const onScroll = () => {
-    if (!top) return;
-    top.classList.toggle('scrolled', scrollY > 8);
-    const max = document.documentElement.scrollHeight - innerHeight;
-    top.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(4) : 0);
-  };
+  const onScroll = () => top && top.classList.toggle('scrolled', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // 4. Load the 3D hero after the page has shown its poster (assets/scene3d.js)
-  if (here && document.querySelector('.stage[data-scene]')) {
-    const load = () => import(new URL('scene3d.js', here).href).catch(e => console.warn('3D not loaded', e));
-    if (document.readyState === 'complete') load(); else addEventListener('load', load, { once: true });
-  }
-
-  // 5. Cards lean slightly toward the cursor (mouse only, not under reduced motion)
-  if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.card, .person').forEach(c => {
-      c.addEventListener('pointermove', e => {
-        const r = c.getBoundingClientRect();
-        c.style.setProperty('--ry', (((e.clientX - r.left) / r.width - 0.5) * 6).toFixed(2) + 'deg');
-        c.style.setProperty('--rx', (-((e.clientY - r.top) / r.height - 0.5) * 6).toFixed(2) + 'deg');
-      });
-      c.addEventListener('pointerleave', () => { c.style.removeProperty('--rx'); c.style.removeProperty('--ry'); });
-    });
-  }
-
-  // 6. Reveal sections as they enter the view
+  // 4. Reveal sections as they enter the view
   const els = document.querySelectorAll('.reveal, .stagger, .band h2, .band .lead, .steps, .methods, .eq');
   els.forEach(e => {
     if (!e.classList.contains('stagger')) e.classList.add('reveal');

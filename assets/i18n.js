@@ -72,24 +72,12 @@ const FA = {
   ml2_t: 'مدل ادبیات', ml2_h: 'آنچه شواهد منتشرشده پیش‌بینی می‌کنند', ml2_p: 'مدل دوم روی شدت‌های کربن هماهنگ‌شده از ۷۲ مطالعهٔ داوری‌شده دربارهٔ آمونیاک، اوره و متانول (۱۸۳ مورد، ۲۰۱۶ تا ۲۰۲۶) آموزش دیده است. شدت کربن یک واحد را از مسیر تولید، منبع برق و جذب کربن پیش‌بینی می‌کند و نتیجهٔ خود واحد را در برابر ادبیات می‌سنجد.',
   ml3_t: 'اعتبارسنجی', ml3_h: 'آزموده روی دادهٔ ندیده', ml3_p: 'مدل جایگزین روی سناریوهایی که در آموزش نبوده‌اند ارزیابی می‌شود و مدل ادبیات با کنار گذاشتن هر مطالعه به‌طور کامل، یکی‌یکی. هرجا مدل‌های ساده و تفسیرپذیر به خوبی شبکه‌های عصبی پیش‌بینی کنند، همان‌ها ترجیح داده می‌شوند.'
 };
-Object.assign(FA, {
-  hero_k: 'مجموعه‌ای پژوهشی برای صنایع انرژی‌بر',
-  hero_cap: 'واحد صنعتی و همزاد دیجیتال آن',
-  chip1: 'CIPHER · ارزیابی چرخهٔ حیات · اگزرژی · مونت‌کارلو',
-  chip2: 'آمونیاک · اوره · متانول',
-  chip3: 'سیاهه · عدم قطعیت · محک جهانی · کلاس',
-  ladder_cap: 'A تا G · روی یک کلاس بروید یا آن را لمس کنید',
-  ia_mark: 'نشان سه‌بعدی CarbonTwin: حلقه‌ای یکپارچه، یعنی واحد صنعتی، که به پیکسل‌های داده تبدیل می‌شود',
-  ia_ladder: 'هفت کلاس CIPHER، از A (بهترین ۱۰٪ تولیدکنندگان) تا G (کربن‌برترین ۱۰٪)، به‌صورت میله‌های سه‌بعدی'
-});
 const EN = {};
 document.querySelectorAll('[data-i]').forEach(n => { EN[n.dataset.i] = n.textContent; });
-document.querySelectorAll('[data-ia]').forEach(n => { EN[n.dataset.ia] = n.getAttribute('aria-label'); });
 function set(lang) {
   const t = lang === 'fa' ? FA : EN;
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i]').forEach(n => { const v = t[n.dataset.i]; if (v) n.textContent = v; });
-  document.querySelectorAll('[data-ia]').forEach(n => { const v = t[n.dataset.ia]; if (v) n.setAttribute('aria-label', v); });
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   try { localStorage.setItem('ct-lang', lang); } catch (e) {}
 }

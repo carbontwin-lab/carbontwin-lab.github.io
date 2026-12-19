@@ -8,7 +8,7 @@
 <meta name="description" content="CIPHER — Carbon Intensity of Petrochemicals: Harmonised, Exergy-based, Risk-adjusted. Method overview.">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add("js","no-intro")</script>
 </head>
@@ -26,29 +26,21 @@
 </div></header>
 
 <main>
-<section class="hero sky"><div class="hero-bg" aria-hidden="true"></div><div class="wrap">
+<section class="hero sky"><div class="hero-bg" aria-hidden="true"></div><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
   <div>
-    <span class="tag on-dark" data-i="cp_tag">Method · paper in preparation</span>
+    <span class="tag" style="background:rgba(255,255,255,.12);color:#7FE0D6" data-i="cp_tag">Method · paper in preparation</span>
     <h1 data-i="cp_h">CIPHER</h1>
     <p data-i="cp_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. One number per product and plant that can be compared across countries, with its uncertainty stated, and a class from A to G.</p>
   </div>
-  <div class="stage-wrap">
-    <div class="stage" data-scene="ladder" role="img" aria-label="The seven CIPHER classes, A (best 10% of producers) to G (most carbon-intensive 10%), as 3D bars" data-ia="ia_ladder">
-    <svg class="poster" viewBox="0 0 440 440" aria-hidden="true"><path d="M40 60h132l18 17-18 17H40z" fill="#1a9641"/><text x="56" y="84" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">A</text><path d="M40 106h162l18 17-18 17H40z" fill="#5bb450"/><text x="56" y="130" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">B</text><path d="M40 152h192l18 17-18 17H40z" fill="#a6d96a"/><text x="56" y="176" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">C</text><path d="M40 198h222l18 17-18 17H40z" fill="#f2d64b"/><text x="56" y="222" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">D</text><path d="M40 244h252l18 17-18 17H40z" fill="#fdae61"/><text x="56" y="268" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">E</text><path d="M40 290h282l18 17-18 17H40z" fill="#f46d43"/><text x="56" y="314" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">F</text><path d="M40 336h312l18 17-18 17H40z" fill="#d73027"/><text x="56" y="360" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18">G</text></svg>
-    </div>
-    <p class="stage-cap" data-i="ladder_cap">A to G · hover or tap a class</p>
-  </div>
-</div>
-<div class="wrap chips" aria-hidden="true"><span data-i="chip3">Inventory · Uncertainty · Benchmark · Class</span><span data-i="chip2">Ammonia · Urea · Methanol</span></div>
-<img class="skyline" src="assets/img/skyline.svg" alt="" aria-hidden="true"></section>
+</div><img class="skyline" src="assets/img/skyline.svg" alt="" aria-hidden="true"></section>
 
 <section class="band"><div class="wrap two">
-  <div><div class="kicker"><span class="no"></span><span data-i="q_k">The question</span></div><h2 data-i="q_h">How carbon-intensive is this product, compared with the world?</h2><img class="fig side reveal" src="assets/img/world.svg" alt=""></div>
+  <div><div class="kicker" data-i="q_k">The question</div><h2 data-i="q_h">How carbon-intensive is this product, compared with the world?</h2><img class="fig side reveal" src="assets/img/world.svg" alt=""></div>
   <div><p class="lead" data-i="q_p">Carbon footprints of the same product differ with the boundary, the energy system, the treatment of co-products and the quality of the data. CIPHER fixes each of these choices, so that a tonne of ammonia, urea or methanol from one plant can be set fairly against producers elsewhere.</p></div>
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <div class="kicker"><span class="no"></span><span data-i="s_k">How it works</span></div>
+  <div class="kicker" data-i="s_k">How it works</div>
   <h2 data-i="s_h">Six steps from inventory to class</h2>
   <img class="fig wide flip reveal" src="assets/img/pipeline.svg" alt="">
   <div class="steps">
@@ -63,7 +55,7 @@
 
 <section class="band"><div class="wrap two">
   <div>
-    <div class="kicker"><span class="no"></span><span data-i="r_k">Risk-adjusted value</span></div>
+    <div class="kicker" data-i="r_k">Risk-adjusted value</div>
     <h2 data-i="r_h">Poorly documented plants pay a penalty</h2>
     <p class="lead" data-i="r_p">The ranking value is the median of the simulated intensity plus a share of its upper spread. Measured data narrow the spread and lower the value; guesses widen it. This mirrors how border-adjustment schemes treat default values.</p>
   </div>
@@ -75,7 +67,7 @@
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <div class="kicker"><span class="no"></span><span data-i="c_k">Integrated complexes</span></div>
+  <div class="kicker" data-i="c_k">Integrated complexes</div>
   <h2 data-i="c_h">Three ways to treat a co-product</h2>
   <div class="methods">
     <div class="card"><img class="fig top" src="assets/img/coA.svg" alt=""><span class="tag">A</span><h3 data-i="c1_h">No allocation</h3><p data-i="c1_p">All burden stays with the main product. An upper bound.</p></div>
@@ -86,7 +78,7 @@
 
 <section class="band"><div class="wrap two">
   <div>
-    <div class="kicker"><span class="no"></span><span data-i="ro_k">Robustness</span></div>
+    <div class="kicker" data-i="ro_k">Robustness</div>
     <h2 data-i="ro_h">A class you can defend</h2>
     <p class="lead" data-i="ro_p">Before a class is reported, CIPHER tests how easily it could change. The same tests are run for every plant and every version of the index.</p>
     <img class="fig side reveal" src="assets/img/robust.svg" alt="">
@@ -100,7 +92,7 @@
 </div></section>
 
 <section class="band alt"><div class="wrap">
-  <div class="kicker"><span class="no"></span><span data-i="sc_k">Scenarios</span></div>
+  <div class="kicker" data-i="sc_k">Scenarios</div>
   <h2 data-i="sc_h">Pathways to 2050, measure by measure</h2>
   <p class="lead" data-i="sc_p">CIPHER is also a planning tool. Seven decarbonisation levers are added to the plant model, each as a share of activity, and combined into pathways. Every pathway is run through the same Monte Carlo and classification as today's plant.</p>
   <img class="fig wide reveal" src="assets/img/pathways.svg" alt="">
@@ -109,7 +101,7 @@
     <div class="step"><h3 data-i="sc2_h">Renewable heat and hydrogen</h3><p data-i="sc2_p">Electric or renewable steam; electrolytic hydrogen for ammonia and e-methanol.</p></div>
     <div class="step"><h3 data-i="sc3_h">Carbon capture, biomass and methane</h3><p data-i="sc3_p">Capture of process and flue-gas CO2 with a mass balance between ammonia and urea; biomass co-feed; cuts in upstream methane leakage.</p></div>
   </div>
-  <div class="methods spaced">
+  <div class="methods" style="margin-top:28px">
     <div class="card"><span class="tag">2025 · 2030</span><h3 data-i="pw1_h">Baseline and national policy</h3><p data-i="pw1_p">Today's plant, then the measures already in national plans: no-regret efficiency, methane and grid steps.</p></div>
     <div class="card"><span class="tag">2040</span><h3 data-i="pw2_h">Retrofit</h3><p data-i="pw2_p">Capture, renewable steam and a first share of green hydrogen on existing units.</p></div>
     <div class="card"><span class="tag">2050</span><h3 data-i="pw3_h">Renewable-led</h3><p data-i="pw3_p">Large solar and wind supply, majority green hydrogen and deep capture.</p></div>
@@ -118,7 +110,7 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="kicker"><span class="no"></span><span data-i="ml_k">Machine learning</span></div>
+  <div class="kicker" data-i="ml_k">Machine learning</div>
   <h2 data-i="ml_h">Fast answers, checked against the literature</h2>
   <img class="fig wide reveal" src="assets/img/ml.svg" alt="">
   <div class="methods">
@@ -129,7 +121,7 @@
 </div></section>
 
 <section class="band alt"><div class="wrap two">
-  <div><div class="kicker"><span class="no"></span><span data-i="rel_k">Release</span></div><h2 data-i="rel_h">Open code, protected plant data</h2><img class="fig side reveal" src="assets/img/release.svg" alt=""></div>
+  <div><div class="kicker" data-i="rel_k">Release</div><h2 data-i="rel_h">Open code, protected plant data</h2><img class="fig side reveal" src="assets/img/release.svg" alt=""></div>
   <div>
     <ul class="ticks">
       <li data-i="rel_1">The method paper is in preparation; results will be published there first.</li>
