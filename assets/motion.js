@@ -1,4 +1,4 @@
-// CarbonTwin Lab: logo pixels, opening transition, scroll reveals.
+// CarbonPortrait: logo pixels, opening transition, scroll reveals.
 (() => {
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

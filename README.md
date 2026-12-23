@@ -1,6 +1,8 @@
 # carbontwin-lab.github.io
 
-Website of CarbonTwin Lab (GitHub Pages). Static HTML, no build step.
+Website of CarbonPortrait (GitHub Pages). Static HTML, no build step.
+
+Live at https://carbonportrait.com (set by the `CNAME` file; DNS is on Cloudflare, records "DNS only").
 
 - `index.html` — lab page
 - `cipher.html` — CIPHER index method page
