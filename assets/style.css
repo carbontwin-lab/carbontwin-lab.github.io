@@ -133,7 +133,7 @@ ul.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;
 .card{position:relative;overflow:hidden}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--teal),var(--mint));transform:scaleX(0);transform-origin:left;transition:transform .35s}
 .card:hover::before{transform:none}
-.person img{box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--teal)}
+.person img,.avatar{box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--teal)}
 
 /* ===== opening transition ===== */
 #intro{display:none}
