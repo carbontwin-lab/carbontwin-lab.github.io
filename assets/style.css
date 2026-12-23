@@ -75,6 +75,7 @@ ul.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;
 .people{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:30px}
 .person{display:flex;gap:22px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:24px}
 .person img,.avatar{width:128px;height:128px;border-radius:50%;object-fit:cover;flex:none;background:var(--deep)}
+.person img{background:#fff}
 .avatar{display:grid;place-items:center;color:var(--mint);font-weight:700;font-size:38px;letter-spacing:.02em}
 .person h3{font-size:22px;color:light-dark(var(--deep),#fff)}
 .person .role{color:var(--teal);font-weight:600;font-size:15px;margin-top:2px}
