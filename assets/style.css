@@ -80,6 +80,7 @@ ul.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;
 .person .role{color:var(--teal);font-weight:600;font-size:15px;margin-top:2px}
 .person p{color:var(--mute);font-size:16px;margin:10px 0 12px}
 @media(max-width:560px){.person{flex-direction:column}.person img,.avatar{width:104px;height:104px}}
+@media(min-width:561px){.person p{text-align:justify;-webkit-hyphens:auto;hyphens:auto}}
 
 /* footer */
 .foot{background:var(--deep);color:#c9dbe5;padding:44px 0;font-size:15px}
