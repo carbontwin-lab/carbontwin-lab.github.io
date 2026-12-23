@@ -9,7 +9,7 @@
     for (let i = 0; i < 9; i++) {
       const a = (-90 + 180 * (i + 0.5) / 9) * Math.PI / 180, s = 40 - 2.8 * i;
       const x = 220 + 140 * Math.cos(a), y = 220 + 140 * Math.sin(a);
-      h += `<rect style="--i:${i}" x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="5" fill="${i < 5 ? '#7FE0D6' : '#14A098'}"/>`;
+      h += `<rect style="--i:${i}" x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="5" fill="${i < 5 ? '#E3C766' : '#C9A227'}"/>`;
     }
     g.innerHTML = h;
   });
