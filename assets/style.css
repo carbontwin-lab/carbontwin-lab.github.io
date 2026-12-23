@@ -68,6 +68,7 @@ ul.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;
 .rung{display:flex;align-items:center;gap:12px}
 .rung b{display:flex;align-items:center;height:34px;color:#fff;padding:0 12px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);font-size:16px}
 .rung span{font-size:14px;color:var(--mute);white-space:nowrap}
+@media(max-width:1100px){.ladder{padding-right:90px}.rung b{flex:none}.rung span{flex:none;width:125px;line-height:1.25;white-space:normal}}
 .note{font-size:14px;color:var(--mute)}
 .methods{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:24px}
 
