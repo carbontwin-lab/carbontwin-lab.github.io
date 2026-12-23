@@ -1,6 +1,6 @@
 /* VOICE: calm, exact, industrial — an engineering firm's site, not a startup splash.
    IDEA: the physical plant and its digital twin — a solid ring that dissolves into data.
-   PICTURE: the CarbonTwin mark drawn large, with plant-to-model flow lines.
+   PICTURE: the CarbonPortrait mark drawn large, with plant-to-model flow lines.
    COLOUR and TYPE: deep petrol #0F3D5E, teal #14A098, mint #7FE0D6 on white; Inter / Vazirmatn.
    LAYOUT: dark hero band, white content bands, one dark closing band. */
 :root{color-scheme:light dark;--deep:#0F3D5E;--teal:#14A098;--mint:#7FE0D6;--bg:light-dark(#ffffff,#0b1820);--alt:light-dark(#f3f7f9,#102430);--ink:light-dark(#10202b,#e6eef2);--mute:light-dark(#526370,#93a6b2);--line:light-dark(#dde5eb,#24343f)}
