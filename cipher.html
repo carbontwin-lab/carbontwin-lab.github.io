@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CIPHER index — CarbonPortrait</title>
-<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonPortrait. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes, robustness tests, decarbonisation scenarios, machine-learning models and the release plan for code and data. Bilingual English and Persian.">
+<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonPortrait. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes, robustness tests, decarbonisation scenarios, machine-learning models and the release plan for code and data. In English, Spanish and Persian, light and dark.">
 <meta name="description" content="CIPHER — Carbon Intensity of Petrochemicals: Harmonised, Exergy-based, Risk-adjusted. Method overview.">
 <link rel="canonical" href="https://carbonportrait.com/cipher.html">
 <meta property="og:url" content="https://carbonportrait.com/cipher.html">
@@ -12,20 +12,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.classList.add("js")</script>
+<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t}catch(e){}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
-  <nav class="nav" id="nav" aria-label="Main">
+  <nav class="nav" id="nav" aria-label="Main" data-a="main">
     <a href="index.html#approach" data-i="nav_approach">Approach</a>
     <a href="cipher.html" aria-current="page" data-i="nav_cipher">CIPHER index</a>
     <a href="index.html#tools" data-i="nav_tools">Tools</a>
     <a href="index.html#team" data-i="nav_team">Team</a>
     <a href="#contact" data-i="nav_contact">Contact</a>
   </nav>
-  <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fa" aria-pressed="false">فا</button></div>
-  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+  <div class="lang" role="group" aria-label="Language" data-a="lang"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="es" aria-pressed="false">ES</button><button data-lang="fa" aria-pressed="false">فا</button></div>
+  <button class="mode" type="button" aria-pressed="false" aria-label="Dark mode" data-a="dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-a="menu"><i></i><i></i></button>
 </div></header>
 
 <main>
@@ -51,7 +52,7 @@
     <div class="step"><h3 data-i="s5_h">Global benchmark</h3><p data-i="s5_p">A harmonised sample of commercial producers of the same product, one value per study, from databases and the literature.</p></div>
     <div class="step"><h3 data-i="s6_h">Class and composite</h3><p data-i="s6_p">The plant's percentile sets its class from A to G; a composite index adds renewable share, carbon retention and exergy efficiency.</p></div>
   </div>
-  <div class="arrows"><button type="button" data-go="-1" aria-label="Previous">‹</button><button type="button" data-go="1" aria-label="Next">›</button></div>
+  <div class="arrows"><button type="button" data-go="-1" aria-label="Previous" data-a="prev">‹</button><button type="button" data-go="1" aria-label="Next" data-a="next">›</button></div>
 </div></section>
 
 <section class="band"><div class="wrap two">

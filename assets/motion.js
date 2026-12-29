@@ -1,8 +1,20 @@
-// CarbonPortrait: menu, plant-to-twin scroll, step gallery, entrances.
+// CarbonPortrait: light and dark, menu, plant-to-twin scroll, step gallery, entrances.
 (() => {
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = v => Math.min(1, Math.max(0, v));
+
+  // 0. Light and dark: the device decides until the visitor uses the switch
+  const mode = document.querySelector('.mode'), night = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : night.matches;
+  const show = () => { root.classList.toggle('is-dark', isDark()); mode.setAttribute('aria-pressed', isDark()); };
+  mode.addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('ct-theme', root.dataset.theme); } catch (e) {}
+    show();
+  });
+  night.addEventListener('change', show); show();
+  new MutationObserver(show).observe(root, { attributeFilter: ['data-theme'] });
 
   // 1. Phone menu
   const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
