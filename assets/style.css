@@ -109,10 +109,18 @@ html[lang=es] .stage .say h1{font-size:clamp(35px,5vw,72px)}html[lang=es] .stage
 
 /* A to G */
 .big{font-size:clamp(34px,5vw,64px)}
-.classes{display:flex;align-items:flex-end;gap:clamp(5px,1vw,14px);height:clamp(220px,30vw,400px);margin-top:clamp(40px,6vw,84px);direction:ltr}
-.bar{flex:1;height:var(--h);background:var(--c);border-radius:clamp(10px,1.5vw,20px);display:grid;place-items:start center;padding-top:clamp(10px,1.4vw,20px)}
-.bar b{font-size:clamp(22px,3.4vw,46px);font-weight:600;line-height:1;color:#1d1d1f}
-.bar:is(:first-child,:last-child) b{color:#fff}
+/* A to G: seven dark glass chips; the light inside rises with carbon intensity */
+.classes{display:flex;gap:clamp(5px,1.1vw,16px);height:clamp(190px,27vw,340px);margin-top:clamp(40px,6vw,84px);direction:ltr}
+.chip{--r:clamp(11px,2vw,28px);position:relative;flex:1;display:grid;place-items:start center;padding-top:clamp(18px,3vw,40px);border-radius:var(--r);isolation:isolate;
+  background:linear-gradient(165deg,#2c2c30,#0c0c0e 55%);box-shadow:0 clamp(12px,2vw,28px) clamp(20px,3vw,44px) -16px color-mix(in srgb,var(--c) 60%,transparent);transition:transform .5s var(--ease)}
+.chip::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;transform-origin:bottom;
+  background:radial-gradient(90% calc(var(--h)*.62) at 50% 100%,color-mix(in srgb,var(--c) 78%,#fff),transparent),radial-gradient(150% var(--h) at 50% 100%,var(--c),color-mix(in srgb,var(--c) 45%,transparent) 55%,transparent)}
+.chip::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:linear-gradient(to top,color-mix(in srgb,var(--c) 40%,#fff),var(--c) 45%,rgba(255,255,255,.28));
+  -webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.chip b{font-size:clamp(28px,6.4vw,92px);font-weight:600;line-height:1;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+@media(hover:hover){.chip:hover{transform:translateY(-10px) scale(1.04)}}
+.track{height:4px;border-radius:4px;margin-top:clamp(30px,3.6vw,52px);background:linear-gradient(90deg,#1a9641,#5bb450,#a6d96a,#f2d64b,#fdae61,#f46d43,#d73027)}
 .ends{display:flex;justify-content:space-between;gap:24px;margin-top:14px;font-size:14px;color:var(--mute);direction:ltr}
 .feats{list-style:none;margin:clamp(48px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;text-align:start}
 .feats li{border-top:1px solid var(--line);padding-top:16px;font-size:16px;line-height:1.45;font-weight:500}
@@ -184,9 +192,8 @@ html[lang=fa] ul.ticks li{line-height:1.85}
 /* quiet entrance */
 .js .reveal,.js .stagger>*{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
 .js .reveal.in,.js .stagger.in>*{opacity:1;transform:none}
-.js .classes .bar{transform:scaleY(.15);transform-origin:bottom;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.js .classes.in .bar{transform:none}
-.classes .bar:nth-child(2){transition-delay:.06s}.classes .bar:nth-child(3){transition-delay:.12s}.classes .bar:nth-child(4){transition-delay:.18s}.classes .bar:nth-child(5){transition-delay:.24s}.classes .bar:nth-child(6){transition-delay:.3s}.classes .bar:nth-child(7){transition-delay:.36s}
+.js .chip::before{transform:scaleY(0);transition:transform 1.3s cubic-bezier(.2,.8,.2,1) calc(.25s + var(--i)*.11s)}
+.js .classes.in .chip::before{transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .ends span{unicode-bidi:plaintext;text-align:left}.ends span:last-child{text-align:right}
 @media(max-width:734px){.panel.wide{overflow-x:auto;border-radius:22px}.panel.wide img{width:600px;max-width:none}}
