@@ -4,31 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CarbonPortrait</title>
-<meta name="claude:search" content="Website of CarbonPortrait, a research venture building carbon-intensity indices, life cycle assessment and exergy tools for the process industries. Visitors read the mission, the monitor-predict-optimise-evidence approach, the CIPHER index, the tools and how to get in touch. Dark petrol-blue hero with a ring-to-pixels logo, bilingual English and Persian.">
+<meta name="claude:search" content="Website of CarbonPortrait, a research venture building carbon-intensity indices, life cycle assessment and exergy tools for the process industries. Visitors read the mission, the monitor-predict-optimise-evidence approach, the CIPHER index, the tools and how to get in touch. Black hero with a large 3D process plant that turns into its line-drawn digital twin on scroll, big centred headlines, rounded tiles; bilingual English and Persian.">
 <meta name="description" content="CarbonPortrait: industrial carbon intelligence — carbon-intensity indices, LCA and exergy tools for petrochemicals and energy-intensive industry.">
 <link rel="canonical" href="https://carbonportrait.com/">
 <meta property="og:url" content="https://carbonportrait.com/">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("ct-intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("no-intro")}catch(e){}</script>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div id="intro" aria-hidden="true">
-  <div class="intro-in">
-    <svg viewBox="0 0 440 440" class="intro-mark">
-      <path class="arc" d="M220 80 A140 140 0 0 0 220 360" fill="none" stroke="#fff" stroke-width="46"/>
-      <g class="px"></g>
-      <circle class="core" cx="220" cy="220" r="34" fill="#14A098"/>
-    </svg>
-    <div class="intro-word">CarbonPortrait</div>
-    <div class="intro-tag">industrial carbon intelligence</div>
-  </div>
-</div>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>CarbonPortrait</span></a>
-  <nav class="nav" aria-label="Main">
+  <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <nav class="nav" id="nav" aria-label="Main">
     <a href="#approach" data-i="nav_approach">Approach</a>
     <a href="cipher.html" data-i="nav_cipher">CIPHER index</a>
     <a href="#tools" data-i="nav_tools">Tools</a>
@@ -36,92 +25,86 @@
     <a href="#contact" data-i="nav_contact">Contact</a>
   </nav>
   <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fa" aria-pressed="false">فا</button></div>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
 </div></header>
 
 <main>
-<section class="hero sky"><div class="hero-bg" aria-hidden="true"></div><div class="wrap">
-  <div>
+<section class="stage" id="top"><div class="pin">
+  <div class="say first">
     <h1 data-i="hero_h">Industrial carbon intelligence</h1>
     <p data-i="hero_p">We build the indices, models and tools that tell process plants how carbon-intensive their products really are, how they compare with producers worldwide, and which measures cut emissions at the lowest cost.</p>
     <div class="cta"><a class="btn primary" href="cipher.html" data-i="hero_b1">Explore the CIPHER index</a><a class="btn ghost" href="#contact" data-i="hero_b2">Work with us</a></div>
   </div>
-  <svg viewBox="0 0 440 440" role="img" aria-label="CarbonPortrait mark: a solid ring turning into data">
-    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a5878"/><stop offset="1" stop-color="#0F3D5E"/></linearGradient></defs>
-    <circle cx="220" cy="220" r="205" fill="url(#g)"/>
-    <circle cx="220" cy="220" r="205" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
-    <path class="arc" d="M220 80 A140 140 0 0 0 220 360" fill="none" stroke="#fff" stroke-width="46"/>
-    <g class="px float"></g>
-    <circle class="core" cx="220" cy="220" r="34" fill="#14A098"/>
-    <g class="flow" stroke="#7FE0D6" stroke-width="1.5" opacity=".45" fill="none"><path d="M60 220h70"/><path d="M310 220h70"/><path d="M220 60v40"/><path d="M220 340v40"/></g>
-  </svg>
-</div><img class="skyline" src="assets/img/skyline.svg" alt="" aria-hidden="true"></section>
-
-<section class="band" id="approach"><div class="wrap">
-  <div class="kicker reveal" data-i="ap_k">Approach</div>
-  <h2 class="reveal" data-i="ap_h">From plant data to decisions you can defend</h2>
-  <p class="lead reveal" data-i="ap_p">CarbonPortrait follows a plant's emissions through its supply chain, measures them against the world, and tests what would change them.</p>
-  <img class="fig wide reveal" src="assets/img/twin.svg" alt="">
-  <div class="grid stagger">
-    <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3 data-i="m1_h">Monitor</h3><p data-i="m1_p">Stage-by-stage carbon intensity from plant activity data, updated as new months arrive.</p></div>
-    <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/></svg></div><h3 data-i="m2_h">Predict</h3><p data-i="m2_p">Scenarios with uncertainty: gas supply, renewable power, efficiency, capture and markets.</p></div>
-    <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><rect x="4" y="12" width="4" height="8"/><rect x="10" y="8" width="4" height="12"/><rect x="16" y="4" width="4" height="16"/></svg></div><h3 data-i="m3_h">Optimise</h3><p data-i="m3_p">Abatement options ranked by tonnes avoided and cost, combined into credible pathways.</p></div>
-    <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14A098" stroke-width="2"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 data-i="m4_h">Evidence</h3><p data-i="m4_p">Every number traceable to its source, ready for border-adjustment declarations and buyers' questions.</p></div>
+  <div class="plant" role="img" aria-label="3D model of a process plant at night, turning into a line drawing of its digital twin">
+    <picture><source media="(max-width:734px),(orientation:portrait)" srcset="assets/img/plant-m.webp"><img src="assets/img/plant.webp" alt="" fetchpriority="high"></picture>
+    <picture class="twin"><source media="(max-width:734px),(orientation:portrait)" srcset="assets/img/plant-twin-m.webp"><img src="assets/img/plant-twin.webp" alt=""></picture>
+    <i class="edge"></i>
+  </div>
+  <div class="say second">
+    <h2 data-i="ap_h">From plant data to decisions you can defend</h2>
+    <p data-i="ap_p">CarbonPortrait follows a plant's emissions through its supply chain, measures them against the world, and tests what would change them.</p>
   </div>
 </div></section>
 
-<section class="band alt" id="cipher"><div class="wrap two">
-  <div class="reveal">
-    <span class="tag" data-i="ci_tag">Flagship method</span>
-    <h2 data-i="ci_h">CIPHER: a carbon-intensity index for petrochemical products</h2>
-    <p class="lead" data-i="ci_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. CIPHER rates a plant's product against a harmonised global sample of the same product, with uncertainty built in, and gives it a class from A to G.</p>
-    <ul class="ticks">
+<section class="band grey" id="approach"><div class="wrap">
+  <h2 class="kick" data-i="ap_k">Approach</h2>
+  <div class="bento stagger">
+    <div class="tile w7 pic"><div class="txt"><h3 data-i="m1_h">Monitor</h3><p data-i="m1_p">Stage-by-stage carbon intensity from plant activity data, updated as new months arrive.</p></div><img src="assets/img/columns-day.webp" alt="" loading="lazy"></div>
+    <div class="tile w5 dark"><div class="txt"><h3 data-i="m2_h">Predict</h3><p data-i="m2_p">Scenarios with uncertainty: gas supply, renewable power, efficiency, capture and markets.</p></div>
+      <svg class="art" viewBox="0 0 480 280" aria-hidden="true"><defs><linearGradient id="fa" x1="0" x2="1"><stop offset="0" stop-color="#14A098" stop-opacity="0"/><stop offset="1" stop-color="#7FE0D6" stop-opacity=".55"/></linearGradient></defs>
+        <path d="M200 120C290 118 380 70 480 30V262C380 226 290 168 200 120Z" fill="url(#fa)" opacity=".45"/><path d="M200 120C290 126 380 118 480 96V214C380 190 290 146 200 120Z" fill="url(#fa)"/>
+        <path d="M0 78C40 60 66 104 104 96S160 122 200 120" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M200 120C290 132 380 148 480 158" fill="none" stroke="#7FE0D6" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round"/><circle cx="200" cy="120" r="9" fill="#fff"/></svg></div>
+    <div class="tile w5"><div class="txt"><h3 data-i="m3_h">Optimise</h3><p data-i="m3_p">Abatement options ranked by tonnes avoided and cost, combined into credible pathways.</p></div>
+      <svg class="art" viewBox="0 0 480 280" aria-hidden="true"><g fill="#0b7d76"><rect x="36" y="150" width="70" height="86" rx="8"/><rect x="112" y="150" width="104" height="44" rx="8" fill="#14A098"/></g><g><rect x="222" y="122" width="52" height="28" rx="8" fill="#4fc4ba"/><rect x="280" y="92" width="86" height="58" rx="8" fill="#a1a1a6"/><rect x="372" y="34" width="72" height="116" rx="8" fill="#d2d2d7"/></g><path d="M20 150H460" stroke="#1d1d1f" stroke-width="2"/></svg></div>
+    <div class="tile w7"><div class="txt"><h3 data-i="m4_h">Evidence</h3><p data-i="m4_p">Every number traceable to its source, ready for border-adjustment declarations and buyers' questions.</p></div>
+      <svg class="art" viewBox="0 0 680 320" aria-hidden="true"><g fill="none" stroke="#14A098" stroke-width="2.5"><path d="M196 74C290 74 280 176 372 176"/><path d="M196 160C280 160 290 176 372 176"/><path d="M196 246C290 246 280 176 372 176"/></g>
+        <g fill="#f5f5f7"><rect x="44" y="42" width="152" height="64" rx="16"/><rect x="44" y="128" width="152" height="64" rx="16"/><rect x="44" y="214" width="152" height="64" rx="16"/></g>
+        <g fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M62 82a15 15 0 1 1 26 0M75 74l7-8"/><path d="M80 144l-11 18h13l-3 15 12-19H79z"/><path d="M65 230h14l8 8v26H65zM71 246h9M71 254h9"/></g>
+        <g fill="#c7c7cc"><rect x="106" y="62" width="70" height="8" rx="4"/><rect x="106" y="78" width="44" height="8" rx="4"/><rect x="106" y="148" width="60" height="8" rx="4"/><rect x="106" y="164" width="72" height="8" rx="4"/><rect x="106" y="234" width="72" height="8" rx="4"/><rect x="106" y="250" width="38" height="8" rx="4"/></g>
+        <g fill="#0b7d76"><circle cx="196" cy="74" r="6"/><circle cx="196" cy="160" r="6"/><circle cx="196" cy="246" r="6"/></g>
+        <path d="M372 28a20 20 0 0 1 20-20H600a20 20 0 0 1 20 20V320H372Z" fill="#1d1d1f"/><g fill="#48484a"><rect x="402" y="42" width="120" height="12" rx="6"/><rect x="402" y="68" width="186" height="8" rx="4"/><rect x="402" y="86" width="160" height="8" rx="4"/><rect x="402" y="246" width="186" height="8" rx="4"/><rect x="402" y="264" width="186" height="8" rx="4"/><rect x="402" y="282" width="130" height="8" rx="4"/></g>
+        <rect x="402" y="126" width="188" height="96" rx="18" fill="#0b7d76"/><path d="M474 176l15 15 30-33" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="372" cy="176" r="7" fill="#7FE0D6"/></svg></div>
+  </div>
+</div></section>
+
+<section class="band" id="cipher"><div class="wrap mid">
+  <p class="eyebrow" data-i="ci_tag">Flagship method</p>
+  <h2 class="big" data-i="ci_h">CIPHER: a carbon‑intensity index for petrochemical products</h2>
+  <p class="lead" data-i="ci_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. CIPHER rates a plant's product against a harmonised global sample of the same product, with uncertainty built in, and gives it a class from A to G.</p>
+  <div class="cta"><a class="btn primary" href="cipher.html" data-i="ci_b">How CIPHER works</a></div>
+  <div class="classes reveal" role="img" aria-label="Classes A to G"><div class="bar" style="--c:#1a9641;--h:34%"><b>A</b></div><div class="bar" style="--c:#5bb450;--h:45%"><b>B</b></div><div class="bar" style="--c:#a6d96a;--h:56%"><b>C</b></div><div class="bar" style="--c:#f2d64b;--h:67%"><b>D</b></div><div class="bar" style="--c:#fdae61;--h:78%"><b>E</b></div><div class="bar" style="--c:#f46d43;--h:89%"><b>F</b></div><div class="bar" style="--c:#d73027;--h:100%"><b>G</b></div></div>
+  <div class="ends"><span data-i="cl_a">best 10% of producers</span><span data-i="cl_g">most carbon-intensive 10%</span></div>
+  <ul class="feats stagger">
       <li data-i="ci_l1">Covers ammonia, urea and methanol in its first version</li>
       <li data-i="ci_l2">Separates the plant's performance from its country's energy system</li>
       <li data-i="ci_l3">Treats co-products of integrated complexes consistently</li>
       <li data-i="ci_l4">Ranks plants with probabilities, not single numbers</li>
       <li data-i="ci_l5">Tests decarbonisation pathways to 2050 and checks results against the published literature with machine learning</li>
     </ul>
-    <div class="cta"><a class="btn primary" href="cipher.html" data-i="ci_b">How CIPHER works</a></div>
-  </div>
-  <div class="ladder reveal" aria-label="Classes A to G">
-    <div class="rung"><b style="background:#1a9641;width:38%">A</b><span data-i="cl_a">best 10% of producers</span></div>
-    <div class="rung"><b style="background:#5bb450;width:45%">B</b></div>
-    <div class="rung"><b style="background:#a6d96a;width:52%">C</b></div>
-    <div class="rung"><b style="background:#f2d64b;width:59%">D</b></div>
-    <div class="rung"><b style="background:#fdae61;width:66%">E</b></div>
-    <div class="rung"><b style="background:#f46d43;width:73%">F</b></div>
-    <div class="rung"><b style="background:#d73027;width:80%">G</b><span data-i="cl_g">most carbon-intensive 10%</span></div>
-  </div>
 </div></section>
 
-<section class="band" id="tools"><div class="wrap">
-  <div class="kicker" data-i="to_k">Tools</div>
-  <h2 class="reveal" data-i="to_h">What we are building</h2>
+<section class="band grey" id="tools"><div class="wrap">
+  <p class="eyebrow" data-i="to_k">Tools</p>
+  <h2 data-i="to_h">What we are building</h2>
   <div class="grid stagger">
-    <div class="card"><img class="fig top" src="assets/img/tool_pkg.svg" alt=""><span class="tag" data-i="t1_s">Release with the paper</span><h3 data-i="t1_h">CIPHER Python package</h3><p data-i="t1_p">Open-source engine for the index: inventories, Monte Carlo uncertainty, co-product rules, benchmarks and classes. Code under MIT, data under CC BY 4.0.</p></div>
-    <div class="card"><img class="fig top" src="assets/img/tool_app.svg" alt=""><span class="tag" data-i="t2_s">Pilot</span><h3 data-i="t2_h">CarbonPortrait app</h3><p data-i="t2_p">A bilingual decision dashboard for plant and commercial managers: monitoring, scenarios, abatement options and evidence reports.</p></div>
-    <div class="card"><img class="fig top" src="assets/img/tool_lca.svg" alt=""><span class="tag" data-i="t3_s">Studies</span><h3 data-i="t3_h">LCA and exergy assessments</h3><p data-i="t3_p">Plant-level life cycle and exergy analyses that locate where carbon and useful energy are lost, and what to fix first.</p></div>
+    <div class="card"><div class="panel"><img src="assets/img/tool_pkg.svg" alt="" loading="lazy"></div><span class="tag" data-i="t1_s">Release with the paper</span><h3 data-i="t1_h">CIPHER Python package</h3><p data-i="t1_p">Open-source engine for the index: inventories, Monte Carlo uncertainty, co-product rules, benchmarks and classes. Code under MIT, data under CC BY 4.0.</p></div>
+    <div class="card"><div class="panel screen"><div><img src="assets/img/plant.webp" alt="" loading="lazy"></div></div><span class="tag" data-i="t2_s">Pilot</span><h3 data-i="t2_h">CarbonPortrait app</h3><p data-i="t2_p">A bilingual decision dashboard for plant and commercial managers: monitoring, scenarios, abatement options and evidence reports.</p></div>
+    <div class="card"><div class="panel"><img src="assets/img/tool_lca.svg" alt="" loading="lazy"></div><span class="tag" data-i="t3_s">Studies</span><h3 data-i="t3_h">LCA and exergy assessments</h3><p data-i="t3_p">Plant-level life cycle and exergy analyses that locate where carbon and useful energy are lost, and what to fix first.</p></div>
   </div>
 </div></section>
 
-<section class="band alt"><div class="wrap two">
-  <div>
-    <div class="kicker" data-i="wn_k">Why now</div>
-    <h2 data-i="wn_h">Carbon content is becoming a price</h2>
-    <img class="fig side reveal" src="assets/img/trade.svg" alt="">
-  </div>
-  <div>
-    <p class="lead" data-i="wn_p1">Since January 2026 the EU's Carbon Border Adjustment Mechanism prices the embedded emissions of imported ammonia, urea and other fertilisers. Importers who cannot document actual emissions pay on conservative default values.</p>
-    <p class="lead" data-i="wn_p2">Buyers in Japan, Korea and Europe are setting carbon-intensity thresholds for low-carbon ammonia. Producers who can measure, verify and improve their carbon intensity keep their markets.</p>
-  </div>
+<section class="band dark why"><div class="wrap">
+  <p class="eyebrow" data-i="wn_k">Why now</p>
+  <h2 class="huge" data-i="wn_h">Carbon content is becoming a price</h2>
+  <div class="cols"><p data-i="wn_p1">Since January 2026 the EU's Carbon Border Adjustment Mechanism prices the embedded emissions of imported ammonia, urea and other fertilisers. Importers who cannot document actual emissions pay on conservative default values.</p><p data-i="wn_p2">Buyers in Japan, Korea and Europe are setting carbon-intensity thresholds for low-carbon ammonia. Producers who can measure, verify and improve their carbon intensity keep their markets.</p></div>
 </div></section>
 
-<section class="band" id="team"><div class="wrap">
-  <div class="kicker" data-i="te_k">Team</div>
-  <h2 class="reveal" data-i="te_title">The people behind CarbonPortrait</h2>
+<section class="band grey" id="team"><div class="wrap">
+  <p class="eyebrow" data-i="te_k">Team</p>
+  <h2 data-i="te_title">The people behind CarbonPortrait</h2>
   <div class="people stagger">
     <article class="person">
-      <img src="assets/pouria.jpg" alt="Dr. Pouria Javaheri" width="160" height="160">
+      <img src="assets/pouria.jpg" alt="Dr. Pouria Javaheri" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="te_h">Dr. Pouria Javaheri</h3>
         <div class="role" data-i="te_r">Founder and lead researcher</div>
@@ -130,7 +113,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/rafiee.jpg" alt="Dr. Shahin Rafiee" width="160" height="160">
+      <img src="assets/rafiee.jpg" alt="Dr. Shahin Rafiee" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="sr_h">Dr. Shahin Rafiee</h3>
         <div class="role" data-i="sr_r">Scientific supervisor</div>
@@ -139,7 +122,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/aghbashlo.jpg" alt="Dr. Mortaza Aghbashlo" width="160" height="160">
+      <img src="assets/aghbashlo.jpg" alt="Dr. Mortaza Aghbashlo" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="ma_h">Dr. Mortaza Aghbashlo</h3>
         <div class="role" data-i="ma_r">Scientific supervisor</div>
@@ -148,7 +131,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/kardar.jpg" alt="Dr. Saeid Kardar" width="160" height="160">
+      <img src="assets/kardar.jpg" alt="Dr. Saeid Kardar" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="sk_h">Dr. Saeid Kardar</h3>
         <div class="role" data-i="sk_r">Scientific advisor</div>
@@ -158,11 +141,17 @@
     </article>
   </div>
 </div></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2 data-i="co_h">Work with us</h2>
+  <p class="lead" data-i="co_p">For collaborations, pilots and data partnerships, write to us on LinkedIn.</p>
+  <div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a></div>
+</div></section>
 </main>
 
-<footer class="foot" id="contact"><div class="wrap">
-  <div><strong style="color:#fff" data-i="co_h">Work with us</strong><div data-i="co_p">For collaborations, pilots and data partnerships, write to us on LinkedIn.</div></div>
-  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a><span>© 2026 CarbonPortrait</span></div>
+<footer class="foot"><div class="wrap">
+  <span dir="ltr">© 2026 CarbonPortrait</span>
+  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
 </div></footer>
 
 <script src="assets/i18n.js"></script>

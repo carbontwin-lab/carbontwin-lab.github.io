@@ -10,14 +10,14 @@
 <meta property="og:url" content="https://carbonportrait.com/cipher.html">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.classList.add("js","no-intro")</script>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>CarbonPortrait</span></a>
-  <nav class="nav" aria-label="Main">
+  <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <nav class="nav" id="nav" aria-label="Main">
     <a href="index.html#approach" data-i="nav_approach">Approach</a>
     <a href="cipher.html" aria-current="page" data-i="nav_cipher">CIPHER index</a>
     <a href="index.html#tools" data-i="nav_tools">Tools</a>
@@ -25,27 +25,25 @@
     <a href="#contact" data-i="nav_contact">Contact</a>
   </nav>
   <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fa" aria-pressed="false">فا</button></div>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
 </div></header>
 
 <main>
-<section class="hero sky"><div class="hero-bg" aria-hidden="true"></div><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
-  <div>
-    <span class="tag" style="background:rgba(255,255,255,.12);color:#7FE0D6" data-i="cp_tag">Method · paper in preparation</span>
+<section class="opener"><div class="say">
+    <p class="eyebrow" data-i="cp_tag">Method · paper in preparation</p>
     <h1 data-i="cp_h">CIPHER</h1>
     <p data-i="cp_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. One number per product and plant that can be compared across countries, with its uncertainty stated, and a class from A to G.</p>
-  </div>
-</div><img class="skyline" src="assets/img/skyline.svg" alt="" aria-hidden="true"></section>
+  </div><img src="assets/img/towers.webp" alt="" fetchpriority="high"></section>
 
 <section class="band"><div class="wrap two">
-  <div><div class="kicker" data-i="q_k">The question</div><h2 data-i="q_h">How carbon-intensive is this product, compared with the world?</h2><img class="fig side reveal" src="assets/img/world.svg" alt=""></div>
+  <div><p class="eyebrow" data-i="q_k">The question</p><h2 data-i="q_h">How carbon‑intensive is this product, compared with the world?</h2><div class="panel side"><img src="assets/img/world.svg" alt="" loading="lazy"></div></div>
   <div><p class="lead" data-i="q_p">Carbon footprints of the same product differ with the boundary, the energy system, the treatment of co-products and the quality of the data. CIPHER fixes each of these choices, so that a tonne of ammonia, urea or methanol from one plant can be set fairly against producers elsewhere.</p></div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="kicker" data-i="s_k">How it works</div>
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="s_k">How it works</p>
   <h2 data-i="s_h">Six steps from inventory to class</h2>
-  <img class="fig wide flip reveal" src="assets/img/pipeline.svg" alt="">
-  <div class="steps">
+  <div class="gallery" tabindex="0">
     <div class="step"><h3 data-i="s1_h">Inventory</h3><p data-i="s1_p">Plant inputs and emissions per kg of product, cradle to gate, from process data and life cycle databases (IPCC AR6 GWP100).</p></div>
     <div class="step"><h3 data-i="s2_h">Energy-mix term</h3><p data-i="s2_p">Every energy input evaluated with national and with global reference factors, to separate the plant from its country's grid and gas supply.</p></div>
     <div class="step"><h3 data-i="s3_h">Co-products</h3><p data-i="s3_p">Steam and other co-products of integrated complexes shared out by exergy, with system expansion and no allocation as checks.</p></div>
@@ -53,37 +51,38 @@
     <div class="step"><h3 data-i="s5_h">Global benchmark</h3><p data-i="s5_p">A harmonised sample of commercial producers of the same product, one value per study, from databases and the literature.</p></div>
     <div class="step"><h3 data-i="s6_h">Class and composite</h3><p data-i="s6_p">The plant's percentile sets its class from A to G; a composite index adds renewable share, carbon retention and exergy efficiency.</p></div>
   </div>
+  <div class="arrows"><button type="button" data-go="-1" aria-label="Previous">‹</button><button type="button" data-go="1" aria-label="Next">›</button></div>
 </div></section>
 
 <section class="band"><div class="wrap two">
   <div>
-    <div class="kicker" data-i="r_k">Risk-adjusted value</div>
+    <p class="eyebrow" data-i="r_k">Risk-adjusted value</p>
     <h2 data-i="r_h">Poorly documented plants pay a penalty</h2>
     <p class="lead" data-i="r_p">The ranking value is the median of the simulated intensity plus a share of its upper spread. Measured data narrow the spread and lower the value; guesses widen it. This mirrors how border-adjustment schemes treat default values.</p>
   </div>
   <div>
-    <img class="fig reveal" src="assets/img/risk.svg" alt="">
+    <div class="panel "><img src="assets/img/risk.svg" alt="" loading="lazy"></div>
     <div class="eq">CI = Σ<sub>k</sub> E<sub>k</sub>·EF<sub>k,r</sub> + Σ<sub>j</sub> A<sub>j</sub>·EF<sub>j</sub><br>CI<sub>U</sub> = P50(CI) + λ · [P95(CI) − P50(CI)],&nbsp; λ = 0.5</div>
     <p class="note" data-i="r_n">E: energy carriers per kg product; EF: their emission factors in region r; A: other activities (direct emissions, chemicals, catalysts).</p>
   </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="kicker" data-i="c_k">Integrated complexes</div>
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="c_k">Integrated complexes</p>
   <h2 data-i="c_h">Three ways to treat a co-product</h2>
-  <div class="methods">
-    <div class="card"><img class="fig top" src="assets/img/coA.svg" alt=""><span class="tag">A</span><h3 data-i="c1_h">No allocation</h3><p data-i="c1_p">All burden stays with the main product. An upper bound.</p></div>
-    <div class="card"><img class="fig top" src="assets/img/coB.svg" alt=""><span class="tag">B</span><h3 data-i="c2_h">Exergy allocation</h3><p data-i="c2_p">Burden shared by the work potential of each output. The central case.</p></div>
-    <div class="card"><img class="fig top" src="assets/img/coC.svg" alt=""><span class="tag">C</span><h3 data-i="c3_h">System expansion</h3><p data-i="c3_p">The main product is credited with what the co-product replaces. A check.</p></div>
+  <div class="methods stagger">
+    <div class="card"><div class="panel"><img src="assets/img/coA.svg" alt="" loading="lazy"></div><span class="tag">A</span><h3 data-i="c1_h">No allocation</h3><p data-i="c1_p">All burden stays with the main product. An upper bound.</p></div>
+    <div class="card"><div class="panel"><img src="assets/img/coB.svg" alt="" loading="lazy"></div><span class="tag">B</span><h3 data-i="c2_h">Exergy allocation</h3><p data-i="c2_p">Burden shared by the work potential of each output. The central case.</p></div>
+    <div class="card"><div class="panel"><img src="assets/img/coC.svg" alt="" loading="lazy"></div><span class="tag">C</span><h3 data-i="c3_h">System expansion</h3><p data-i="c3_p">The main product is credited with what the co-product replaces. A check.</p></div>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap two">
   <div>
-    <div class="kicker" data-i="ro_k">Robustness</div>
+    <p class="eyebrow" data-i="ro_k">Robustness</p>
     <h2 data-i="ro_h">A class you can defend</h2>
     <p class="lead" data-i="ro_p">Before a class is reported, CIPHER tests how easily it could change. The same tests are run for every plant and every version of the index.</p>
-    <img class="fig side reveal" src="assets/img/robust.svg" alt="">
+    <div class="panel side"><img src="assets/img/robust.svg" alt="" loading="lazy"></div>
   </div>
   <ul class="ticks">
     <li data-i="ro_1">Global sensitivity (Sobol and Morris) shows which inputs drive the result: gas supply, direct emissions, co-product rule or the risk weight.</li>
@@ -93,17 +92,17 @@
   </ul>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-  <div class="kicker" data-i="sc_k">Scenarios</div>
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="sc_k">Scenarios</p>
   <h2 data-i="sc_h">Pathways to 2050, measure by measure</h2>
   <p class="lead" data-i="sc_p">CIPHER is also a planning tool. Seven decarbonisation levers are added to the plant model, each as a share of activity, and combined into pathways. Every pathway is run through the same Monte Carlo and classification as today's plant.</p>
-  <img class="fig wide reveal" src="assets/img/pathways.svg" alt="">
+  <div class="panel wide"><img src="assets/img/pathways.svg" alt="" loading="lazy"></div>
   <div class="steps">
     <div class="step"><h3 data-i="sc1_h">Efficiency and renewable power</h3><p data-i="sc1_p">Energy efficiency; a cleaner national grid and dedicated solar and wind supply, including rooftop PV.</p></div>
     <div class="step"><h3 data-i="sc2_h">Renewable heat and hydrogen</h3><p data-i="sc2_p">Electric or renewable steam; electrolytic hydrogen for ammonia and e-methanol.</p></div>
     <div class="step"><h3 data-i="sc3_h">Carbon capture, biomass and methane</h3><p data-i="sc3_p">Capture of process and flue-gas CO2 with a mass balance between ammonia and urea; biomass co-feed; cuts in upstream methane leakage.</p></div>
   </div>
-  <div class="methods" style="margin-top:28px">
+  <div class="methods stagger">
     <div class="card"><span class="tag">2025 · 2030</span><h3 data-i="pw1_h">Baseline and national policy</h3><p data-i="pw1_p">Today's plant, then the measures already in national plans: no-regret efficiency, methane and grid steps.</p></div>
     <div class="card"><span class="tag">2040</span><h3 data-i="pw2_h">Retrofit</h3><p data-i="pw2_p">Capture, renewable steam and a first share of green hydrogen on existing units.</p></div>
     <div class="card"><span class="tag">2050</span><h3 data-i="pw3_h">Renewable-led</h3><p data-i="pw3_p">Large solar and wind supply, majority green hydrogen and deep capture.</p></div>
@@ -112,18 +111,18 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="kicker" data-i="ml_k">Machine learning</div>
+  <p class="eyebrow" data-i="ml_k">Machine learning</p>
   <h2 data-i="ml_h">Fast answers, checked against the literature</h2>
-  <img class="fig wide reveal" src="assets/img/ml.svg" alt="">
-  <div class="methods">
+  <div class="panel wide"><img src="assets/img/ml.svg" alt="" loading="lazy"></div>
+  <div class="methods stagger">
     <div class="card"><span class="tag" data-i="ml1_t">Surrogate</span><h3 data-i="ml1_h">Instant scenarios</h3><p data-i="ml1_p">A hybrid model pairs the exact lever equations with a Gaussian process trained on the full Monte Carlo. It returns the median, the upper percentile and the class of any lever setting in a fraction of a second, so the app can explore pathways live.</p></div>
     <div class="card"><span class="tag" data-i="ml2_t">Literature model</span><h3 data-i="ml2_h">What the published evidence predicts</h3><p data-i="ml2_p">A second model is trained on carbon intensities harmonised from 72 peer-reviewed studies of ammonia, urea and methanol (183 cases, 2016–2026). It predicts a plant's intensity from its route, power source and capture, and tests a plant's own result against the literature.</p></div>
     <div class="card"><span class="tag" data-i="ml3_t">Validation</span><h3 data-i="ml3_h">Tested on unseen data</h3><p data-i="ml3_p">The surrogate is scored on scenarios it was not trained on; the literature model on whole studies held out one at a time. Simple, interpretable models are preferred where they predict as well as neural networks.</p></div>
   </div>
 </div></section>
 
-<section class="band alt"><div class="wrap two">
-  <div><div class="kicker" data-i="rel_k">Release</div><h2 data-i="rel_h">Open code, protected plant data</h2><img class="fig side reveal" src="assets/img/release.svg" alt=""></div>
+<section class="band grey"><div class="wrap two">
+  <div><p class="eyebrow" data-i="rel_k">Release</p><h2 data-i="rel_h">Open code, protected plant data</h2><div class="panel side"><img src="assets/img/release.svg" alt="" loading="lazy"></div></div>
   <div>
     <ul class="ticks">
       <li data-i="rel_1">The method paper is in preparation; results will be published there first.</li>
@@ -132,11 +131,17 @@
     </ul>
   </div>
 </div></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2 data-i="co_h">Work with us</h2>
+  <p class="lead" data-i="co_p">For collaborations, pilots and data partnerships, write to us on LinkedIn.</p>
+  <div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a></div>
+</div></section>
 </main>
 
-<footer class="foot" id="contact"><div class="wrap">
-  <div><strong style="color:#fff" data-i="co_h">Work with us</strong><div data-i="co_p">For collaborations, pilots and data partnerships, write to us on LinkedIn.</div></div>
-  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a><span>© 2026 CarbonPortrait</span></div>
+<footer class="foot"><div class="wrap">
+  <span dir="ltr">© 2026 CarbonPortrait</span>
+  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
 </div></footer>
 <script src="assets/i18n.js"></script>
 <script src="assets/motion.js"></script>
