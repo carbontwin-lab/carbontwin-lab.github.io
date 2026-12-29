@@ -1,4 +1,4 @@
-// Persian translations; English is the text written in the HTML.
+// Persian and Spanish translations; English is the text written in the HTML.
 {
 const FA = {
   nav_approach: 'رویکرد', nav_cipher: 'شاخص CIPHER', nav_tools: 'ابزارها', nav_team: 'تیم', nav_contact: 'تماس',
@@ -19,7 +19,7 @@ const FA = {
   to_k: 'ابزارها', to_h: 'آنچه می‌سازیم',
   t1_s: 'انتشار همراه با مقاله', t1_h: 'بستهٔ پایتون CIPHER',
   t1_p: 'موتور متن‌باز شاخص: موجودی، عدم قطعیت مونت‌کارلو، قواعد هم‌محصول، بنچمارک و کلاس‌ها. کد با مجوز MIT و داده با CC BY 4.0.',
-  t2_s: 'آزمایشی', t2_h: 'اپ CarbonPortrait', t2_p: 'داشبورد تصمیم دوزبانه برای مدیران واحد و بازرگانی: پایش، سناریو، گزینه‌های کاهش و گزارش مستند.',
+  t2_s: 'آزمایشی', t2_h: 'اپ CarbonPortrait', t2_p: 'داشبورد تصمیم چندزبانه برای مدیران واحد و بازرگانی: پایش، سناریو، گزینه‌های کاهش و گزارش مستند.',
   t3_s: 'مطالعات', t3_h: 'ارزیابی چرخهٔ عمر و اگزرژی', t3_p: 'تحلیل چرخهٔ عمر و اگزرژی در سطح واحد، برای یافتن جایی که کربن و انرژی مفید هدر می‌رود و آنچه باید اول اصلاح شود.',
   wn_k: 'چرا اکنون', wn_h: 'محتوای کربنی به قیمت تبدیل می‌شود',
   wn_p1: 'از ژانویهٔ ۲۰۲۶ سازوکار تنظیم مرزی کربن اتحادیهٔ اروپا (CBAM) برای انتشار نهفته در آمونیاک، اوره و دیگر کودهای وارداتی هزینه تعیین می‌کند. واردکنندگانی که نتوانند انتشار واقعی را مستند کنند، بر پایهٔ مقادیر پیش‌فرض محافظه‌کارانه هزینه می‌پردازند.',
@@ -74,16 +74,102 @@ const FA = {
   ml2_t: 'مدل ادبیات', ml2_h: 'آنچه شواهد منتشرشده پیش‌بینی می‌کنند', ml2_p: 'مدل دوم روی شدت‌های کربن هماهنگ‌شده از ۷۲ مطالعهٔ داوری‌شده دربارهٔ آمونیاک، اوره و متانول (۱۸۳ مورد، ۲۰۱۶ تا ۲۰۲۶) آموزش دیده است. شدت کربن یک واحد را از مسیر تولید، منبع برق و جذب کربن پیش‌بینی می‌کند و نتیجهٔ خود واحد را در برابر ادبیات می‌سنجد.',
   ml3_t: 'اعتبارسنجی', ml3_h: 'آزموده روی دادهٔ ندیده', ml3_p: 'مدل جایگزین روی سناریوهایی که در آموزش نبوده‌اند ارزیابی می‌شود و مدل ادبیات با کنار گذاشتن هر مطالعه به‌طور کامل، یکی‌یکی. هرجا مدل‌های ساده و تفسیرپذیر به خوبی شبکه‌های عصبی پیش‌بینی کنند، همان‌ها ترجیح داده می‌شوند.'
 };
+const ES = {
+  nav_approach: 'Enfoque', nav_cipher: 'Índice CIPHER', nav_tools: 'Herramientas', nav_team: 'Equipo', nav_contact: 'Contacto',
+  hero_h: 'Inteligencia de carbono industrial',
+  hero_p: 'Creamos los índices, modelos y herramientas que muestran a las plantas de proceso cuánto carbono llevan realmente sus productos, cómo se comparan con los productores de todo el mundo y qué medidas reducen las emisiones al menor coste.',
+  hero_b1: 'Descubra el índice CIPHER', hero_b2: 'Trabaje con nosotros',
+  ap_k: 'Enfoque', ap_h: 'De los datos de planta a decisiones que puede defender',
+  ap_p: 'CarbonPortrait sigue las emisiones de una planta a lo largo de su cadena de suministro, las compara con las del resto del mundo y comprueba qué las cambiaría.',
+  m1_h: 'Seguimiento', m1_p: 'Intensidad de carbono etapa por etapa a partir de los datos de actividad de la planta, actualizada con cada nuevo mes.',
+  m2_h: 'Predicción', m2_p: 'Escenarios con incertidumbre: suministro de gas, electricidad renovable, eficiencia, captura y mercados.',
+  m3_h: 'Optimización', m3_p: 'Opciones de reducción ordenadas por toneladas evitadas y coste, combinadas en rutas creíbles.',
+  m4_h: 'Evidencia', m4_p: 'Cada cifra se puede rastrear hasta su fuente, lista para las declaraciones de ajuste en frontera y las preguntas de los compradores.',
+  ci_tag: 'Método principal', ci_h: 'CIPHER: un índice de intensidad de carbono para productos petroquímicos',
+  ci_p: 'Intensidad de carbono de productos petroquímicos: armonizada, basada en la exergía y ajustada al riesgo. CIPHER compara el producto de una planta con una muestra mundial armonizada del mismo producto, con la incertidumbre incluida, y le asigna una clase de la A a la G.',
+  ci_l1: 'Abarca amoníaco, urea y metanol en su primera versión', ci_l2: 'Separa el desempeño de la planta del sistema energético de su país',
+  ci_l3: 'Trata de forma coherente los coproductos de los complejos integrados', ci_l4: 'Clasifica las plantas con probabilidades, no con una sola cifra',
+  ci_l5: 'Prueba rutas de descarbonización hasta 2050 y contrasta los resultados con la literatura publicada mediante aprendizaje automático',
+  ci_b: 'Cómo funciona CIPHER', cl_a: 'el 10 % mejor de los productores', cl_g: 'el 10 % con más carbono',
+  to_k: 'Herramientas', to_h: 'Lo que estamos creando',
+  t1_s: 'Se publicará con el artículo', t1_h: 'Paquete CIPHER para Python',
+  t1_p: 'Motor de código abierto del índice: inventarios, incertidumbre de Monte Carlo, reglas para coproductos, valores de referencia y clases. Código con licencia MIT y datos con CC BY 4.0.',
+  t2_s: 'Piloto', t2_h: 'Aplicación CarbonPortrait', t2_p: 'Un panel de decisión multilingüe para responsables de planta y comerciales: seguimiento, escenarios, opciones de reducción e informes con evidencia.',
+  t3_s: 'Estudios', t3_h: 'Análisis de ciclo de vida y de exergía', t3_p: 'Análisis de ciclo de vida y de exergía a nivel de planta que localizan dónde se pierden carbono y energía útil, y qué corregir primero.',
+  wn_k: 'Por qué ahora', wn_h: 'El carbono se convierte en precio',
+  wn_p1: 'Desde enero de 2026, el Mecanismo de Ajuste en Frontera por Carbono (CBAM) de la UE pone precio a las emisiones incorporadas del amoníaco, la urea y otros fertilizantes importados. Los importadores que no pueden documentar las emisiones reales pagan según valores por defecto conservadores.',
+  wn_p2: 'Los compradores de Japón, Corea y Europa están fijando umbrales de intensidad de carbono para el amoníaco bajo en carbono. Los productores que pueden medir, verificar y mejorar su intensidad de carbono conservan sus mercados.',
+  te_k: 'Equipo', te_title: 'Las personas detrás de CarbonPortrait', te_h: 'Dr. Pouria Javaheri', te_r: 'Fundador e investigador principal',
+  te_p: 'Investigador en modelización de la huella de carbono de las cadenas de suministro petroquímicas, con trabajos en análisis de ciclo de vida, análisis exergético, incertidumbre de Monte Carlo, aprendizaje automático y optimización multiobjetivo de sistemas de energía y residuos. Consultor de la industria y de organismos públicos en gestión del carbono.',
+  sr_h: 'Dr. Shahin Rafiee', sr_r: 'Supervisor científico', sr_l: 'Perfil universitario',
+  sr_p: 'Catedrático de ingeniería de maquinaria agrícola en la Universidad de Teherán, donde obtuvo el doctorado en 2003. Investiga el uso de la energía en la agricultura y el procesado de alimentos, el secado, la biomasa y los biocombustibles, los sistemas de energía renovable y el análisis ambiental de ciclo de vida.',
+  ma_h: 'Dr. Mortaza Aghbashlo', ma_r: 'Supervisor científico', ma_l: 'Perfil universitario',
+  ma_p: 'Miembro del profesorado de ingeniería de maquinaria agrícola en la Universidad de Teherán, donde obtuvo el doctorado en 2012. Investiga el análisis exergético de sistemas energéticos, los biocombustibles y la bioenergía, la evaluación de la sostenibilidad y el aprendizaje automático.',
+  sk_h: 'Dr. Saeid Kardar', sk_r: 'Asesor científico',
+  sk_p: 'Ingeniero ambiental (doctor) y directivo en industria, medio ambiente y desarrollo sostenible, y cofundador de Carbon Futures Academy. Su trabajo abarca las tecnologías ambientales, la gestión del carbono, la sostenibilidad industrial y la reducción de emisiones en las industrias petroquímicas y de uso intensivo de energía.',
+  co_h: 'Trabaje con nosotros', co_p: 'Para colaboraciones, pilotos y acuerdos de datos, escríbanos por LinkedIn.',
+  cp_tag: 'Método · artículo en preparación', cp_h: 'CIPHER',
+  cp_p: 'Intensidad de carbono de productos petroquímicos: armonizada, basada en la exergía y ajustada al riesgo. Una cifra por producto y planta que se puede comparar entre países, con su incertidumbre declarada y una clase de la A a la G.',
+  q_k: 'La pregunta', q_h: '¿Cuánto carbono lleva este producto en comparación con el resto del mundo?',
+  q_p: 'Las huellas de carbono de un mismo producto varían según los límites del sistema, el sistema energético, el tratamiento de los coproductos y la calidad de los datos. CIPHER fija cada una de estas elecciones para que una tonelada de amoníaco, urea o metanol de una planta se pueda comparar de forma justa con la de otros productores.',
+  s_k: 'Cómo funciona', s_h: 'Seis pasos del inventario a la clase',
+  s1_h: 'Inventario', s1_p: 'Entradas y emisiones de la planta por kg de producto, de la cuna a la puerta, a partir de datos de proceso y bases de datos de ciclo de vida (IPCC AR6 GWP100).',
+  s2_h: 'Término de mezcla energética', s2_p: 'Cada entrada de energía se evalúa con factores de referencia nacionales y mundiales, para separar la planta de la red eléctrica y el suministro de gas de su país.',
+  s3_h: 'Coproductos', s3_p: 'El vapor y otros coproductos de los complejos integrados se reparten por exergía; la expansión del sistema y la opción sin asignación sirven de comprobación.',
+  s4_h: 'Incertidumbre', s4_p: 'Las puntuaciones de calidad de los datos se convierten en distribuciones de probabilidad; una simulación de Monte Carlo da el rango de cada resultado.',
+  s5_h: 'Referencia mundial', s5_p: 'Una muestra armonizada de productores comerciales del mismo producto, un valor por estudio, procedente de bases de datos y de la literatura.',
+  s6_h: 'Clase e índice compuesto', s6_p: 'El percentil de la planta fija su clase de la A a la G; un índice compuesto añade la parte renovable, la retención de carbono y la eficiencia exergética.',
+  r_k: 'Valor ajustado al riesgo', r_h: 'Las plantas mal documentadas pagan una penalización',
+  r_p: 'El valor de clasificación es la mediana de la intensidad simulada más una parte de su dispersión superior. Los datos medidos reducen la dispersión y bajan el valor; las suposiciones la amplían. Así tratan también los mecanismos de ajuste en frontera los valores por defecto.',
+  r_n: 'E: portadores de energía por kg de producto; EF: sus factores de emisión en la región r; A: otras actividades (emisiones directas, productos químicos, catalizadores).',
+  c_k: 'Complejos integrados', c_h: 'Tres formas de tratar un coproducto',
+  c1_h: 'Sin asignación', c1_p: 'Toda la carga se queda en el producto principal. Es un límite superior.',
+  c2_h: 'Asignación por exergía', c2_p: 'La carga se reparte según el potencial de trabajo de cada salida. Es el caso central.',
+  c3_h: 'Expansión del sistema', c3_p: 'Al producto principal se le descuenta lo que el coproducto sustituye. Es una comprobación.',
+  ro_k: 'Robustez', ro_h: 'Una clase que puede defender',
+  ro_p: 'Antes de comunicar una clase, CIPHER comprueba con qué facilidad podría cambiar. Las mismas pruebas se hacen para cada planta y cada versión del índice.',
+  ro_1: 'La sensibilidad global (Sobol y Morris) muestra qué entradas determinan el resultado: el suministro de gas, las emisiones directas, la regla de coproductos o el peso del riesgo.',
+  ro_2: 'Una matriz de elecciones metodológicas recalcula la clase con todas las combinaciones de asignación, peso del riesgo y factores de energía.',
+  ro_3: 'El análisis estocástico de aceptabilidad multicriterio convierte la incertidumbre en una probabilidad para cada clase, de modo que una planta cercana al límite de una clase se muestra como tal.',
+  ro_4: 'Las pruebas de exclusión uno a uno retiran por turno cada productor de referencia para comprobar que ningún estudio decide la clase por sí solo.',
+  sc_k: 'Escenarios', sc_h: 'Rutas hasta 2050, medida a medida',
+  sc_p: 'CIPHER es también una herramienta de planificación. Se añaden al modelo de la planta siete palancas de descarbonización, cada una como parte de la actividad, y se combinan en rutas. Cada ruta pasa por la misma simulación de Monte Carlo y la misma clasificación que la planta actual.',
+  sc1_h: 'Eficiencia y electricidad renovable', sc1_p: 'Eficiencia energética; una red nacional más limpia y suministro solar y eólico propio, incluida la fotovoltaica en cubierta.',
+  sc2_h: 'Calor e hidrógeno renovables', sc2_p: 'Vapor eléctrico o renovable; hidrógeno electrolítico para amoníaco y e-metanol.',
+  sc3_h: 'Captura de carbono, biomasa y metano', sc3_p: 'Captura de CO2 de proceso y de gases de combustión, con un balance de masa entre amoníaco y urea; biomasa como materia prima complementaria; reducción de las fugas de metano aguas arriba.',
+  pw1_h: 'Situación actual y política nacional', pw1_p: 'La planta de hoy y después las medidas ya incluidas en los planes nacionales: pasos útiles en cualquier caso en eficiencia, metano y red eléctrica.',
+  pw2_h: 'Renovación', pw2_p: 'Captura, vapor renovable y una primera parte de hidrógeno verde en las unidades existentes.',
+  pw3_h: 'Liderada por renovables', pw3_p: 'Gran suministro solar y eólico, mayoría de hidrógeno verde y captura profunda.',
+  sc_n: 'Resultados: el cambio en la intensidad de carbono y la clase, el efecto marginal de cada palanca (valores de Shapley y pruebas de un factor cada vez), una hoja de ruta por fases y el potencial de mitigación de cada medida. Los coproductos se tratan con asignación por exergía, con la expansión del sistema como comprobación.',
+  ml_k: 'Aprendizaje automático', ml_h: 'Respuestas rápidas, contrastadas con la literatura',
+  ml1_t: 'Modelo sustituto', ml1_h: 'Escenarios al instante', ml1_p: 'Un modelo híbrido combina las ecuaciones exactas de las palancas con un proceso gaussiano entrenado con la simulación de Monte Carlo completa. Devuelve la mediana, el percentil superior y la clase de cualquier ajuste de las palancas en una fracción de segundo, para que la aplicación explore rutas en directo.',
+  ml2_t: 'Modelo de la literatura', ml2_h: 'Lo que predice la evidencia publicada', ml2_p: 'Un segundo modelo se entrena con intensidades de carbono armonizadas de 72 estudios revisados por pares sobre amoníaco, urea y metanol (183 casos, 2016–2026). Predice la intensidad de una planta a partir de su proceso, su fuente de electricidad y la captura, y contrasta el resultado propio de la planta con la literatura.',
+  ml3_t: 'Validación', ml3_h: 'Probado con datos no vistos', ml3_p: 'El modelo sustituto se evalúa con escenarios que no se usaron para entrenarlo; el de la literatura, con estudios completos que se excluyen de uno en uno. Se prefieren modelos sencillos e interpretables cuando predicen tan bien como las redes neuronales.',
+  rel_k: 'Publicación', rel_h: 'Código abierto, datos de planta protegidos',
+  rel_1: 'El artículo del método está en preparación; los resultados se publicarán allí primero.',
+  rel_2: 'El paquete de Python y los datos de referencia se publicarán con el artículo, el código con licencia MIT y los datos con CC BY 4.0, con un DOI citable.',
+  rel_3: 'Los datos de planta son confidenciales y solo se comparten con el permiso de los operadores.'
+};
+// Names of controls, for screen readers.
+const NAMES = {
+  menu: { en: 'Menu', es: 'Menú', fa: 'منو' }, dark: { en: 'Dark mode', es: 'Modo oscuro', fa: 'حالت تیره' },
+  lang: { en: 'Language', es: 'Idioma', fa: 'زبان' }, main: { en: 'Main', es: 'Principal', fa: 'اصلی' },
+  prev: { en: 'Previous', es: 'Anterior', fa: 'قبلی' }, next: { en: 'Next', es: 'Siguiente', fa: 'بعدی' },
+  classes: { en: 'Classes A to G', es: 'Clases de la A a la G', fa: 'کلاس‌های A تا G' },
+  plant: { en: '3D model of a process plant at night, turning into a line drawing of its digital twin', es: 'Modelo 3D de una planta de proceso de noche que se convierte en el dibujo de líneas de su gemelo digital', fa: 'مدل سه‌بعدی یک واحد فرایندی در شب که به طرح خطی دوقلوی دیجیتال خود تبدیل می‌شود' }
+};
 const EN = {};
 document.querySelectorAll('[data-i]').forEach(n => { EN[n.dataset.i] = n.textContent; });
 function set(lang) {
-  const t = lang === 'fa' ? FA : EN;
+  const t = { fa: FA, es: ES }[lang] || EN;
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i]').forEach(n => { const v = t[n.dataset.i]; if (v) n.textContent = v; });
+  document.querySelectorAll('[data-a]').forEach(n => n.setAttribute('aria-label', NAMES[n.dataset.a][lang]));
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   try { localStorage.setItem('ct-lang', lang); } catch (e) {}
 }
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => set(b.dataset.lang)));
 let saved = null; try { saved = localStorage.getItem('ct-lang'); } catch (e) {}
-if (saved === 'fa' || (!saved && (navigator.language || '').startsWith('fa'))) set('fa');
+const wanted = saved || (navigator.language || '').slice(0, 2);
+if (wanted === 'fa' || wanted === 'es') set(wanted);
 }

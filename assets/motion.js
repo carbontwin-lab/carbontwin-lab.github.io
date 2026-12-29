@@ -1,54 +1,68 @@
-// CarbonPortrait: logo pixels, opening transition, scroll reveals.
+// CarbonPortrait: light and dark, menu, plant-to-twin scroll, step gallery, entrances.
 (() => {
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = v => Math.min(1, Math.max(0, v));
 
-  // 1. Pixels of the mark: a ring dissolving into data
-  document.querySelectorAll('g.px').forEach(g => {
-    let h = '';
-    for (let i = 0; i < 9; i++) {
-      const a = (-90 + 180 * (i + 0.5) / 9) * Math.PI / 180, s = 40 - 2.8 * i;
-      const x = 220 + 140 * Math.cos(a), y = 220 + 140 * Math.sin(a);
-      h += `<rect style="--i:${i}" x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="5" fill="${i < 5 ? '#7FE0D6' : '#14A098'}"/>`;
-    }
-    g.innerHTML = h;
+  // 0. Light and dark: the device decides until the visitor uses the switch
+  const mode = document.querySelector('.mode'), night = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : night.matches;
+  const show = () => { root.classList.toggle('is-dark', isDark()); mode.setAttribute('aria-pressed', isDark()); };
+  mode.addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('ct-theme', root.dataset.theme); } catch (e) {}
+    show();
   });
+  night.addEventListener('change', show); show();
+  new MutationObserver(show).observe(root, { attributeFilter: ['data-theme'] });
 
-  // 2. Opening transition (once per visit)
-  const intro = document.getElementById('intro');
-  const ready = () => root.classList.add('ready');
-  if (intro && !root.classList.contains('no-intro')) {
-    root.classList.add('intro-on');
-    const end = () => {
-      if (!root.classList.contains('intro-on')) return;
-      root.classList.remove('intro-on');
-      root.classList.add('intro-out');
-      try { sessionStorage.setItem('ct-intro', '1'); } catch (e) {}
-      setTimeout(ready, 250);
-      setTimeout(() => { intro.remove(); root.classList.remove('intro-out'); }, 1100);
+  // 1. Phone menu
+  const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
+  const open = on => { nav.classList.toggle('open', on); menu.setAttribute('aria-expanded', on); };
+  menu.addEventListener('click', () => open(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) open(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { open(false); menu.focus(); } });
+
+  // 2. The plant turns into its digital twin while the page scrolls
+  const stage = document.querySelector('.stage');
+  if (stage && !reduce) {
+    root.classList.add('scrub');
+    const first = stage.querySelector('.first');
+    let queued = false;
+    const draw = () => {
+      queued = false;
+      const p = clamp(-stage.getBoundingClientRect().top / (stage.offsetHeight - innerHeight));
+      const wipe = clamp((p - .2) / .45);
+      const set = (k, v) => stage.style.setProperty(k, v.toFixed(4));
+      set('--p', p); set('--m', clamp(p / .25)); set('--w', wipe);
+      set('--e', clamp(Math.min(wipe, 1 - wipe) * 12)); set('--s', clamp((p - .5) / .18));
+      first.classList.toggle('gone', p > .17);
     };
-    setTimeout(end, 2500);
-    intro.addEventListener('click', end);
-    addEventListener('keydown', end, { once: true });
-  } else {
-    if (intro) intro.remove();
-    requestAnimationFrame(ready);
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+    addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); draw();
   }
 
-  // 3. Header shadow after scrolling
-  const top = document.querySelector('.top');
-  const onScroll = () => top && top.classList.toggle('scrolled', scrollY > 8);
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  // 3. Arrows of the step gallery (right-to-left pages scroll the other way)
+  document.querySelectorAll('.gallery').forEach(g => {
+    const buttons = [...g.parentElement.querySelectorAll('.arrows button')];
+    const state = () => {
+      const at = Math.abs(g.scrollLeft), max = g.scrollWidth - g.clientWidth;
+      buttons.forEach(b => { b.disabled = b.dataset.go < 0 ? at < 4 : at > max - 4; });
+    };
+    buttons.forEach(b => b.addEventListener('click', () => g.scrollBy({
+      left: b.dataset.go * (root.dir === 'rtl' ? -1 : 1) * (g.firstElementChild.offsetWidth + 20) * 2, behavior: reduce ? 'auto' : 'smooth' })));
+    g.addEventListener('scroll', state, { passive: true }); addEventListener('resize', state); state();
+  });
 
-  // 4. Reveal sections as they enter the view
-  const els = document.querySelectorAll('.reveal, .stagger, .band h2, .band .lead, .steps, .methods, .eq');
+  // 4. Sections come in quietly
+  const els = document.querySelectorAll('.reveal, .stagger, .band .panel.wide, .band h2, .band .lead');
   els.forEach(e => {
     if (!e.classList.contains('stagger')) e.classList.add('reveal');
-    [...(e.classList.contains('stagger') ? e.children : [])].forEach((c, i) => c.style.setProperty('--d', i * 90 + 'ms'));
+    else [...e.children].forEach((c, i) => c.style.setProperty('--d', i * 80 + 'ms'));
   });
   if (reduce || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
   const io = new IntersectionObserver(es => es.forEach(x => {
     if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); }
-  }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  }), { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
   els.forEach(e => io.observe(e));
 })();
