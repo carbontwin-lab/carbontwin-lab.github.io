@@ -6,6 +6,7 @@ Live at https://carbonportrait.com (set by the `CNAME` file; DNS is on Cloudflar
 
 - `index.html`, `cipher.html`, `cbam-ammonia-urea.html`, `ammonia-carbon-footprint.html`, `cbam-calculator.html`: the English pages, edited by hand (lab page, CIPHER method, two guides, CBAM calculator)
 - `es/`, `fa/`, `sitemap.xml`: written by the script, never edited by hand
+- `BingSiteAuth.xml`: proves to Bing Webmaster Tools that the site is ours; keep it
 - `tools/texts.mjs`: Spanish and Persian texts, by `data-i` key; every key needs both
 - `tools/pages.mjs`: title, description and preview-picture words of each page
 - `tools/build.mjs`: run `node tools/build.mjs` after any change of a page or a text (no packages needed)
