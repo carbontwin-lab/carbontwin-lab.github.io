@@ -5,6 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FA, ES, NAMES } from './texts.mjs';
 import { PAGES } from './pages.mjs';
+import { DEFAULTS, PRICES, withDefault } from '../assets/cbam-data.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://carbonportrait.com/';
 const LANGS = { en: ['EN', 'English', 'en_GB'], es: ['ES', 'Español', 'es_ES'], fa: ['فا', 'فارسی', 'fa_IR'] };
@@ -46,6 +47,14 @@ function head(lang, page) {
     `<script type="application/ld+json">${data(lang, page)}</script>`, '<!--/head-->'].join('\n');
 }
 
+const number = { en: 'en-GB', es: 'es', fa: 'fa' };
+// Table of the calculator page: default values and their cost, from assets/cbam-data.js.
+function defaultsTable(lang) {
+  const name = new Intl.DisplayNames([lang], { type: 'region' }), n = v => v.toLocaleString(number[lang], { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const euro = v => v.toLocaleString(number[lang], { style: 'currency', currency: 'EUR' }), price = PRICES[3];
+  return ['EG', 'DZ', 'RU', 'TT', 'SA', 'QA', 'NG', 'US', 'TR', 'UA', 'CN'].map(c =>
+    `\n      <tr><th scope="row">${name.of(c)}</th>${['ammonia', 'urea'].map((p, i) => `<td>${n(DEFAULTS[c][i])}</td><td>${euro(withDefault(p, c, price).cost)}</td>`).join('')}</tr>`).join('') + '\n    ';
+}
 const fill = (html, re, make, what) => { if (!re.test(html)) throw new Error('Missing in page: ' + what); return html.replace(re, make); };
 const faDigits = s => s.replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
 
@@ -55,6 +64,8 @@ for (const [file, page] of Object.entries(PAGES)) {
     let h = fill(source, /<!--head-->[\s\S]*?<!--\/head-->/, () => head(lang, page), 'head');
     h = fill(h, /(<div class="lang"[^>]*>)[\s\S]*?<\/div>/, (_, open) => open + Object.entries(LANGS).map(([l, [short, name]]) =>
       `<a href="${url(l, page.path).slice(SITE.length - 1)}" hreflang="${l}" lang="${l}" title="${name}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${short}</a>`).join('') + '</div>', 'language links');
+    h = h.replace(/<!--defaults-->[\s\S]*?<!--\/defaults-->/, () => '<!--defaults-->' + defaultsTable(lang) + '<!--/defaults-->');
+    h = h.replace(/(<td data-n>)([\d.]+)</g, (_, open, v) => lang === 'en' ? open + v + '<' : open + Number(v).toLocaleString(number[lang], { useGrouping: false }) + '<');
     if (lang !== 'en') {
       const T = TEXT[lang];
       h = h.replace('<html lang="en" dir="ltr">', `<html lang="${lang}" dir="${lang === 'fa' ? 'rtl' : 'ltr'}">`);

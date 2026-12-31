@@ -26,5 +26,23 @@ export const PAGES = {
       description: 'Qué emisiones cuenta el CBAM en el amoníaco y la urea, por qué no se descuenta el CO2 de la urea, datos reales o valores por defecto y qué preparar.' },
     fa: { title: 'محاسبهٔ CBAM برای آمونیاک و اوره | CarbonPortrait', card: 'محاسبهٔ CBAM برای آمونیاک و اوره',
       description: 'در CBAM کدام انتشار آمونیاک و اوره شمرده می‌شود، چرا CO2 اوره کم نمی‌شود، دادهٔ واقعی یا مقدار پیش‌فرض، و کارخانه چه چیزی باید آماده کند.' }
+  },
+  'ammonia-carbon-footprint.html': {
+    path: 'ammonia-carbon-footprint.html', picture: 'footprint', type: 'article', updated: '2026-12-31',
+    en: { title: 'Carbon footprint of ammonia under ISO 14067 | CarbonPortrait', card: 'The carbon footprint of ammonia under ISO 14067',
+      description: 'How to calculate the cradle-to-gate carbon footprint of ammonia under ISO 14067: what to count, a worked example, CO2 to urea, steam and gas supply.' },
+    es: { title: 'Huella de carbono del amoníaco según ISO 14067 | CarbonPortrait', card: 'La huella de carbono del amoníaco según la ISO 14067',
+      description: 'Cómo calcular la huella de carbono del amoníaco de la cuna a la puerta según la ISO 14067: qué contar, un ejemplo, el CO2 de la urea, el vapor y el gas.' },
+    fa: { title: 'ردپای کربن آمونیاک بر پایهٔ ISO 14067 | CarbonPortrait', card: 'ردپای کربن آمونیاک بر پایهٔ ISO 14067',
+      description: 'محاسبهٔ ردپای کربن آمونیاک از گهواره تا دروازه بر پایهٔ ISO 14067: چه چیزی شمرده می‌شود، یک مثال عددی، CO2 ارسالی به اوره، بخار و تأمین گاز.' }
+  },
+  'cbam-calculator.html': {
+    path: 'cbam-calculator.html', picture: 'calculator', type: 'website', updated: '2026-12-31',
+    en: { title: 'CBAM calculator for ammonia and urea, 2026 | CarbonPortrait', card: 'CBAM cost calculator for ammonia and urea',
+      description: 'Free calculator: the CBAM cost per tonne of ammonia or urea imported into the EU in 2026, with default values by country or a plant’s own data.' },
+    es: { title: 'Calculadora del CBAM: amoníaco y urea, 2026 | CarbonPortrait', card: 'Calculadora del coste del CBAM para amoníaco y urea',
+      description: 'Calculadora gratuita: el coste del CBAM por tonelada de amoníaco o urea importada en la UE en 2026, con valores por defecto por país o datos propios.' },
+    fa: { title: 'محاسبه‌گر CBAM آمونیاک و اوره، ۲۰۲۶ | CarbonPortrait', card: 'محاسبه‌گر هزینهٔ CBAM برای آمونیاک و اوره',
+      description: 'محاسبه‌گر رایگان: هزینهٔ CBAM هر تن آمونیاک یا اورهٔ واردشده به اتحادیهٔ اروپا در ۲۰۲۶، با مقدار پیش‌فرض هر کشور یا دادهٔ خود کارخانه.' }
   }
 };
