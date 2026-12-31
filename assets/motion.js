@@ -16,6 +16,12 @@
   night.addEventListener('change', show); show();
   new MutationObserver(show).observe(root, { attributeFilter: ['data-theme'] });
 
+  // The language links are remembered, so the home page opens in the visitor's language next time
+  document.querySelectorAll('.lang a').forEach(a => a.addEventListener('click', () => {
+    try { localStorage.setItem('ct-lang', a.dataset.lang); } catch (e) {}
+    a.hash = location.hash;
+  }));
+
   // 1. Phone menu
   const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
   const open = on => { nav.classList.toggle('open', on); menu.setAttribute('aria-expanded', on); };

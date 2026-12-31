@@ -1,12 +1,16 @@
 # carbontwin-lab.github.io
 
-Website of CarbonPortrait (GitHub Pages). Static HTML, no build step.
+Website of CarbonPortrait (GitHub Pages). Static HTML; the Spanish and Persian pages are written by a small script.
 
 Live at https://carbonportrait.com (set by the `CNAME` file; DNS is on Cloudflare, records "DNS only").
 
-- `index.html` — lab page
-- `cipher.html` — CIPHER index method page
-- `assets/` — stylesheet (light and dark), English/Spanish/Persian texts (`i18n.js`), scroll motion, logo
+- `index.html`, `cipher.html`, `cbam-ammonia-urea.html`: the English pages, edited by hand (lab page, CIPHER method, CBAM guide)
+- `es/`, `fa/`, `sitemap.xml`: written by the script, never edited by hand
+- `tools/texts.mjs`: Spanish and Persian texts, by `data-i` key; every key needs both
+- `tools/pages.mjs`: title, description and preview-picture words of each page
+- `tools/build.mjs`: run `node tools/build.mjs` after any change of a page or a text (no packages needed)
+- `tools/og.mjs`: redraws the link-preview pictures in `assets/og/` (needs Playwright)
+- `assets/`: stylesheet (light and dark), scroll motion, logo
 - `assets/img/*.webp` — renders of the app's own 3D plant model, without labels or data
 
 Public content only: method descriptions, no plant data or results before publication.
