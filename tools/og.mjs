@@ -5,7 +5,7 @@ import { readFileSync, mkdirSync } from 'node:fs';
 import { PAGES } from './pages.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const root = new URL('..', import.meta.url), b64 = f => readFileSync(new URL(f, root)).toString('base64');
-const back = { home: 'plant', cipher: 'towers', cbam: 'plant-twin', footprint: 'plant', calculator: 'plant-twin' }, mark = b64('assets/mark.svg');
+const back = { home: 'plant', cipher: 'towers', cbam: 'plant-twin', footprint: 'plant', calculator: 'plant-twin', allocation: 'towers' }, mark = b64('assets/mark.svg');
 mkdirSync(new URL('assets/og/', root), { recursive: true });
 const browser = await chromium.launch(), page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 for (const p of Object.values(PAGES)) for (const l of ['en', 'es', 'fa']) {
