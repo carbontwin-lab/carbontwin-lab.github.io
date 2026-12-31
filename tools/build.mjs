@@ -22,7 +22,7 @@ const alternates = path => [...Object.keys(LANGS).map(l => [l, url(l, path)]), [
 
 function data(lang, page) {
   const org = { '@type': 'Organization', '@id': SITE + '#organization', name: 'CarbonPortrait', url: SITE,
-    logo: SITE + 'assets/logo-512.png', sameAs: ['https://github.com/carbontwin-lab'],
+    logo: SITE + 'assets/logo-512.png', sameAs: ['https://www.linkedin.com/company/carbonportrait/', 'https://github.com/carbontwin-lab'],
     founder: { '@type': 'Person', name: 'Pouria Javaheri', sameAs: ['https://www.linkedin.com/in/pouriajavaheri', 'https://scholar.google.com/citations?user=QB3zin8AAAAJ'] } };
   const at = url(lang, page.path), t = page[lang];
   const graph = [org];
