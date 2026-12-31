@@ -1,6 +1,40 @@
-// Persian and Spanish translations; English is the text written in the HTML.
-{
-const FA = {
+// Spanish and Persian texts of the website; English is the text written in the HTML at the root.
+// After a change, run: node tools/build.mjs
+export const FA = {
+  cp_more: 'راهنما: CBAM برای آمونیاک و اوره',
+  gd_tag: 'راهنما', gd_h: 'محاسبهٔ CBAM برای آمونیاک و اوره',
+  gd_p: 'چه انتشاری شمرده می‌شود، CO2 اوره چه حکمی دارد و این عدد چرا با ردپای کربن محصول یکی نیست.', gd_upd: 'به‌روزرسانی: ۳۱ دسامبر ۲۰۲۶',
+  g1_h: 'چه کسی و چه زمانی پرداخت می‌کند',
+  g1_p: 'سازوکار تنظیم مرزی کربن اتحادیهٔ اروپا (CBAM) از ۱ ژانویهٔ ۲۰۲۶ هزینهٔ مالی دارد. پرداخت‌کننده واردکننده است، نه کارخانه؛ اما دادهٔ انتشار از کارخانه می‌آید. فروش گواهی‌ها از ۱ فوریهٔ ۲۰۲۷ آغاز می‌شود و نخستین اظهارنامه، برای واردات سال ۲۰۲۶، تا ۳۰ سپتامبر ۲۰۲۷ مهلت دارد. واردکنندهٔ کمتر از ۵۰ تن کالای مشمول در سال معاف است؛ این آستانه برای هیدروژن و برق نیست.',
+  g1_p2: 'آمونیاک، اوره، اسید نیتریک و بیشتر کودهای نیتروژنی مشمول‌اند. متانول تا پایان ۲۰۲۶ در فهرست نیست.',
+  g2_h: 'چه انتشاری شمرده می‌شود',
+  g2_1: 'انتشار مستقیم واحد: همهٔ سوخت‌ها، چه برای گرما مصرف شوند و چه به‌عنوان خوراک، و پالایش گاز دودکش.',
+  g2_2: 'انتشار غیرمستقیم برق مصرفی. برای کودها، برخلاف فولاد و آلومینیوم، این بخش هم شمرده می‌شود.',
+  g2_3: 'انتشار نهفتهٔ پیش‌ماده‌ها؛ برای اوره، پیش از همه آمونیاک.',
+  g2_n: 'مبنای محاسبه برای آمونیاک و اوره نیتروژن موجود در محصول است، نه جرم محصول.',
+  g3_h: 'CO2 مصرف‌شده در اوره کم نمی‌شود',
+  g3_p: 'واحد اوره CO2 واحد آمونیاک را مصرف می‌کند و بسیاری از حساب‌ها آن را کم می‌کنند. CBAM چنین نمی‌کند. راهنمای کمیسیون این CO2 را منتشرشده به شمار می‌آورد، چون پیوند آن در اوره دائمی نیست. CO2 تولیدشده در واحد آمونیاک به حساب آمونیاک می‌رود، و CO2 دریافتی از مجتمع دیگر در واحد اوره شمرده می‌شود، مگر آنکه در مبدأ شمرده شده باشد.',
+  g4_h: 'دادهٔ واقعی یا مقدار پیش‌فرض',
+  g4_p: 'واردکننده می‌تواند از دادهٔ واقعی کارخانه یا از مقدار پیش‌فرض کمیسیون برای هر کشور استفاده کند. مقدار پیش‌فرض کودها ۱٪ افزایش دارد؛ برای کالاهای دیگر این افزایش در ۲۰۲۶ برابر ۱۰٪ است و تا ۲۰۲۸ به ۳۰٪ می‌رسد. پس برای یک واحد کودسازی، سود دادهٔ واقعی از کارکرد بهتر خود واحد می‌آید، نه از پرهیز از جریمه.',
+  g4_p2: 'دادهٔ واقعی باید به تأیید یک تأییدکنندهٔ دارای اعتبار برسد و اصل بر بازدید حضوری از کارخانه است.',
+  g5_h: 'این عدد ردپای کربن محصول نیست',
+  g5_p: 'رایج‌ترین خطا، گزارش یکی به جای دیگری است.',
+  g5_c1: 'CBAM', g5_c2: 'ردپای کربن از گهواره تا دروازه',
+  g5_r1: 'استخراج و انتقال گاز طبیعی', g5_a1: 'شمرده نمی‌شود', g5_b1: 'شمرده می‌شود',
+  g5_r2: 'مبنا', g5_a2: 'نیتروژن محصول', g5_b2: 'معمولاً یک کیلوگرم یا یک تن محصول',
+  g5_r3: 'کاربرد', g5_a3: 'اظهارنامهٔ گمرکی واردکننده', g5_b3: 'پرسش خریدار، مقایسه با تولیدکنندگان دیگر، برنامهٔ کاهش',
+  g6_h: 'اگر کارخانهٔ شما در اتحادیهٔ اروپاست',
+  g6_p: 'محصول شما CBAM نمی‌پردازد، چون واحد شما زیر پوشش سامانهٔ تجارت انتشار اروپا (EU ETS) است. اما سهمیهٔ رایگان کالاهای مشمول CBAM گام‌به‌گام حذف می‌شود، پس شدت کربن هر سال گران‌تر تمام می‌شود.',
+  g6_c1: 'سال', g6_c2: 'سهم باقی‌ماندهٔ سهمیهٔ رایگان',
+  g6_n: 'این برنامهٔ قانون کنونی است. کمیسیون در ژوئیهٔ ۲۰۲۶ حذف کندتری را از ۲۰۲۸ پیشنهاد کرده که هنوز تصویب نشده است.',
+  g7_h: 'آنچه باید آماده کنید',
+  g7_1: 'مرز هر فرایند: آمونیاک، اوره، بخار و برق، جدا از هم.',
+  g7_2: 'مصرف ماهانهٔ سوخت و خوراک، با ارزش حرارتی و ضریب انتشار و منبع هر کدام.',
+  g7_3: 'برق خریداری‌شده و تولید داخلی، با ضریب انتشار هر یک.',
+  g7_4: 'جریان CO2 میان آمونیاک و اوره و هر CO2 که به بیرون می‌رود یا از بیرون می‌آید.',
+  g7_5: 'تولید، خلوص و مقدار نیتروژن هر محصول.',
+  g7_6: 'برنامهٔ پایش مکتوب که تأییدکننده بتواند آن را با کارخانه تطبیق دهد.',
+  gd_src: 'منابع', gd_n: 'این صفحه اطلاعات عمومی است و جای مشاورهٔ حقوقی یا تأیید رسمی را نمی‌گیرد. قواعد تغییر می‌کنند؛ پیش از اظهار، متن رسمی را ببینید.',
   nav_approach: 'رویکرد', nav_cipher: 'شاخص CIPHER', nav_tools: 'ابزارها', nav_team: 'تیم', nav_contact: 'تماس',
   hero_h: 'هوش کربنی صنعتی',
   hero_p: 'ما شاخص‌ها، مدل‌ها و ابزارهایی می‌سازیم که به واحدهای فرایندی نشان می‌دهند محصولشان واقعاً چقدر کربن‌بر است، در برابر تولیدکنندگان جهان کجا می‌ایستد، و کدام اقدام با کمترین هزینه انتشار را کم می‌کند.',
@@ -74,7 +108,41 @@ const FA = {
   ml2_t: 'مدل ادبیات', ml2_h: 'آنچه شواهد منتشرشده پیش‌بینی می‌کنند', ml2_p: 'مدل دوم روی شدت‌های کربن هماهنگ‌شده از ۷۲ مطالعهٔ داوری‌شده دربارهٔ آمونیاک، اوره و متانول (۱۸۳ مورد، ۲۰۱۶ تا ۲۰۲۶) آموزش دیده است. شدت کربن یک واحد را از مسیر تولید، منبع برق و جذب کربن پیش‌بینی می‌کند و نتیجهٔ خود واحد را در برابر ادبیات می‌سنجد.',
   ml3_t: 'اعتبارسنجی', ml3_h: 'آزموده روی دادهٔ ندیده', ml3_p: 'مدل جایگزین روی سناریوهایی که در آموزش نبوده‌اند ارزیابی می‌شود و مدل ادبیات با کنار گذاشتن هر مطالعه به‌طور کامل، یکی‌یکی. هرجا مدل‌های ساده و تفسیرپذیر به خوبی شبکه‌های عصبی پیش‌بینی کنند، همان‌ها ترجیح داده می‌شوند.'
 };
-const ES = {
+export const ES = {
+  cp_more: 'Guía: el CBAM para el amoníaco y la urea',
+  gd_tag: 'Guía', gd_h: 'Cómo se calcula el CBAM del amoníaco y la urea',
+  gd_p: 'Qué emisiones cuentan, qué ocurre con el CO2 de la urea y por qué esta cifra no es la huella de carbono del producto.', gd_upd: 'Actualizado el 31 de diciembre de 2026',
+  g1_h: 'Quién paga y cuándo',
+  g1_p: 'El Mecanismo de Ajuste en Frontera por Carbono (CBAM) de la UE tiene un coste económico desde el 1 de enero de 2026. Paga el importador, no la planta, pero los datos de emisiones proceden de la planta. Los certificados se venden a partir del 1 de febrero de 2027 y la primera declaración, sobre las importaciones de 2026, vence el 30 de septiembre de 2027. Quien importa menos de 50 toneladas al año de mercancías incluidas queda exento; este umbral no se aplica al hidrógeno ni a la electricidad.',
+  g1_p2: 'Están incluidos el amoníaco, la urea, el ácido nítrico y la mayoría de los fertilizantes nitrogenados. El metanol no figura en la lista a finales de 2026.',
+  g2_h: 'Qué emisiones cuentan',
+  g2_1: 'Las emisiones directas de la planta: todos los combustibles, tanto si dan calor como si son materia prima, y la depuración de los gases de combustión.',
+  g2_2: 'Las emisiones indirectas de la electricidad consumida. En los fertilizantes también cuentan, a diferencia del acero y el aluminio.',
+  g2_3: 'Las emisiones incorporadas de los precursores; en la urea, sobre todo el amoníaco.',
+  g2_n: 'Para el amoníaco y la urea, la base del cálculo es el nitrógeno que contiene el producto, no la masa del producto.',
+  g3_h: 'El CO2 que consume la urea no se descuenta',
+  g3_p: 'Una planta de urea consume CO2 de la planta de amoníaco, y muchos cálculos lo restan. El CBAM no lo hace. La guía de la Comisión lo considera emitido, porque la urea no lo retiene de forma permanente. El CO2 generado en la producción de amoníaco se atribuye al amoníaco, y el CO2 recibido de otra instalación cuenta en la planta de urea, salvo que ya se haya contado en origen.',
+  g4_h: 'Datos reales o valores por defecto',
+  g4_p: 'El importador puede usar los datos reales de la planta o los valores por defecto que la Comisión publica por país. En los fertilizantes, esos valores llevan un recargo del 1 %; en otras mercancías es del 10 % en 2026 y sube al 30 % en 2028. Por eso, para una planta de fertilizantes, la ventaja de los datos reales viene de funcionar mejor que el valor por defecto, no de evitar un recargo.',
+  g4_p2: 'Los datos reales debe comprobarlos un verificador acreditado que, en principio, visita la planta en persona.',
+  g5_h: 'No es la huella de carbono del producto',
+  g5_p: 'El error más habitual es comunicar una cifra en lugar de la otra.',
+  g5_c1: 'CBAM', g5_c2: 'Huella de la cuna a la puerta',
+  g5_r1: 'Extracción y transporte del gas natural', g5_a1: 'No cuenta', g5_b1: 'Cuenta',
+  g5_r2: 'Base', g5_a2: 'Nitrógeno del producto', g5_b2: 'Por lo general, un kilogramo o una tonelada de producto',
+  g5_r3: 'Uso', g5_a3: 'Declaración del importador', g5_b3: 'Preguntas de los compradores, comparación con otros productores, plan de reducción',
+  g6_h: 'Si su planta está en la UE',
+  g6_p: 'Su producto no paga el CBAM, porque la planta ya está en el régimen de comercio de derechos de emisión (RCDE UE). Pero la asignación gratuita para las mercancías del CBAM se retira por etapas, de modo que la intensidad de carbono cuesta más cada año.',
+  g6_c1: 'Año', g6_c2: 'Asignación gratuita que se mantiene',
+  g6_n: 'Es el calendario de la ley vigente. En julio de 2026 la Comisión propuso una retirada más lenta a partir de 2028, que todavía no se ha aprobado.',
+  g7_h: 'Qué debe preparar',
+  g7_1: 'Los límites de cada proceso por separado: amoníaco, urea, vapor y electricidad.',
+  g7_2: 'El consumo mensual de combustibles y materias primas, con su poder calorífico, su factor de emisión y la fuente de cada dato.',
+  g7_3: 'La electricidad comprada y la generada en la planta, cada una con su factor de emisión.',
+  g7_4: 'El CO2 que pasa del amoníaco a la urea y el que entra o sale de la instalación.',
+  g7_5: 'La producción, la pureza y el contenido de nitrógeno de cada producto.',
+  g7_6: 'Un plan de seguimiento por escrito que el verificador pueda contrastar con la planta.',
+  gd_src: 'Fuentes', gd_n: 'Esta página ofrece información general y no sustituye al asesoramiento jurídico ni a una verificación. Las normas cambian: consulte el texto oficial antes de declarar.',
   nav_approach: 'Enfoque', nav_cipher: 'Índice CIPHER', nav_tools: 'Herramientas', nav_team: 'Equipo', nav_contact: 'Contacto',
   hero_h: 'Inteligencia de carbono industrial',
   hero_p: 'Creamos los índices, modelos y herramientas que muestran a las plantas de proceso cuánto carbono llevan realmente sus productos, cómo se comparan con los productores de todo el mundo y qué medidas reducen las emisiones al menor coste.',
@@ -90,7 +158,7 @@ const ES = {
   ci_l1: 'Abarca amoníaco, urea y metanol en su primera versión', ci_l2: 'Separa el desempeño de la planta del sistema energético de su país',
   ci_l3: 'Trata de forma coherente los coproductos de los complejos integrados', ci_l4: 'Clasifica las plantas con probabilidades, no con una sola cifra',
   ci_l5: 'Prueba rutas de descarbonización hasta 2050 y contrasta los resultados con la literatura publicada mediante aprendizaje automático',
-  ci_b: 'Cómo funciona CIPHER', cl_a: 'el 10 % mejor de los productores', cl_g: 'el 10 % con más carbono',
+  ci_b: 'Cómo funciona CIPHER', cl_a: 'el 10 % mejor de los productores', cl_g: 'el 10 % con más carbono',
   to_k: 'Herramientas', to_h: 'Lo que estamos creando',
   t1_s: 'Se publicará con el artículo', t1_h: 'Paquete CIPHER para Python',
   t1_p: 'Motor de código abierto del índice: inventarios, incertidumbre de Monte Carlo, reglas para coproductos, valores de referencia y clases. Código con licencia MIT y datos con CC BY 4.0.',
@@ -151,25 +219,10 @@ const ES = {
   rel_3: 'Los datos de planta son confidenciales y solo se comparten con el permiso de los operadores.'
 };
 // Names of controls, for screen readers.
-const NAMES = {
+export const NAMES = {
   menu: { en: 'Menu', es: 'Menú', fa: 'منو' }, dark: { en: 'Dark mode', es: 'Modo oscuro', fa: 'حالت تیره' },
   lang: { en: 'Language', es: 'Idioma', fa: 'زبان' }, main: { en: 'Main', es: 'Principal', fa: 'اصلی' },
   prev: { en: 'Previous', es: 'Anterior', fa: 'قبلی' }, next: { en: 'Next', es: 'Siguiente', fa: 'بعدی' },
   classes: { en: 'Classes A to G', es: 'Clases de la A a la G', fa: 'کلاس‌های A تا G' },
   plant: { en: '3D model of a process plant at night, turning into a line drawing of its digital twin', es: 'Modelo 3D de una planta de proceso de noche que se convierte en el dibujo de líneas de su gemelo digital', fa: 'مدل سه‌بعدی یک واحد فرایندی در شب که به طرح خطی دوقلوی دیجیتال خود تبدیل می‌شود' }
 };
-const EN = {};
-document.querySelectorAll('[data-i]').forEach(n => { EN[n.dataset.i] = n.textContent; });
-function set(lang) {
-  const t = { fa: FA, es: ES }[lang] || EN;
-  document.documentElement.lang = lang; document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
-  document.querySelectorAll('[data-i]').forEach(n => { const v = t[n.dataset.i]; if (v) n.textContent = v; });
-  document.querySelectorAll('[data-a]').forEach(n => n.setAttribute('aria-label', NAMES[n.dataset.a][lang]));
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-  try { localStorage.setItem('ct-lang', lang); } catch (e) {}
-}
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => set(b.dataset.lang)));
-let saved = null; try { saved = localStorage.getItem('ct-lang'); } catch (e) {}
-const wanted = saved || (navigator.language || '').slice(0, 2);
-if (wanted === 'fa' || wanted === 'es') set(wanted);
-}

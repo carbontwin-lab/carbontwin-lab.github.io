@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--head-->
+<title>CIPHER: índice de intensidad de carbono A–G | CarbonPortrait</title>
+<meta name="description" content="Cómo clasifica CIPHER las plantas de amoníaco, urea y metanol de la A a la G: inventario de la cuna a la puerta, exergía, incertidumbre y referencia mundial.">
+<link rel="canonical" href="https://carbonportrait.com/es/cipher.html">
+<link rel="alternate" hreflang="en" href="https://carbonportrait.com/cipher.html">
+<link rel="alternate" hreflang="es" href="https://carbonportrait.com/es/cipher.html">
+<link rel="alternate" hreflang="fa" href="https://carbonportrait.com/fa/cipher.html">
+<link rel="alternate" hreflang="x-default" href="https://carbonportrait.com/cipher.html">
+<meta property="og:site_name" content="CarbonPortrait">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://carbonportrait.com/es/cipher.html">
+<meta property="og:title" content="CIPHER: índice de intensidad de carbono A–G | CarbonPortrait">
+<meta property="og:description" content="Cómo clasifica CIPHER las plantas de amoníaco, urea y metanol de la A a la G: inventario de la cuna a la puerta, exergía, incertidumbre y referencia mundial.">
+<meta property="og:image" content="https://carbonportrait.com/assets/og/cipher-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CIPHER: un índice de intensidad de carbono de la A a la G">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://carbonportrait.com/#organization","name":"CarbonPortrait","url":"https://carbonportrait.com/","logo":"https://carbonportrait.com/assets/logo-512.png","sameAs":["https://github.com/carbontwin-lab"],"founder":{"@type":"Person","name":"Pouria Javaheri","sameAs":["https://www.linkedin.com/in/pouriajavaheri","https://scholar.google.com/citations?user=QB3zin8AAAAJ"]}},{"@type":"Article","headline":"CIPHER: un índice de intensidad de carbono de la A a la G","description":"Cómo clasifica CIPHER las plantas de amoníaco, urea y metanol de la A a la G: inventario de la cuna a la puerta, exergía, incertidumbre y referencia mundial.","inLanguage":"es","mainEntityOfPage":"https://carbonportrait.com/es/cipher.html","image":"https://carbonportrait.com/assets/og/cipher-es.jpg","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://carbonportrait.com/#organization"},"publisher":{"@id":"https://carbonportrait.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CarbonPortrait","item":"https://carbonportrait.com/es/"},{"@type":"ListItem","position":2,"name":"CIPHER: un índice de intensidad de carbono de la A a la G","item":"https://carbonportrait.com/es/cipher.html"}]}]}</script>
+<!--/head-->
+<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonPortrait. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes, robustness tests, decarbonisation scenarios, machine-learning models and the release plan for code and data. In English, Spanish and Persian, light and dark.">
+<link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t}catch(e){}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/es/"><img src="/assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <nav class="nav" id="nav" aria-label="Principal" data-a="main">
+    <a href="/es/#approach" data-i="nav_approach">Enfoque</a>
+    <a href="/es/cipher.html" aria-current="page" data-i="nav_cipher">Índice CIPHER</a>
+    <a href="/es/#tools" data-i="nav_tools">Herramientas</a>
+    <a href="/es/#team" data-i="nav_team">Equipo</a>
+    <a href="#contact" data-i="nav_contact">Contacto</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma" data-a="lang"><a href="/cipher.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="/es/cipher.html" hreflang="es" lang="es" title="Español" data-lang="es" aria-current="true">ES</a><a href="/fa/cipher.html" hreflang="fa" lang="fa" title="فارسی" data-lang="fa">فا</a></div>
+  <button class="mode" type="button" aria-pressed="false" aria-label="Modo oscuro" data-a="dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú" data-a="menu"><i></i><i></i></button>
+</div></header>
+
+<main>
+<section class="opener"><div class="say">
+    <p class="eyebrow" data-i="cp_tag">Método · artículo en preparación</p>
+    <h1 data-i="cp_h">CIPHER</h1>
+    <p data-i="cp_p">Intensidad de carbono de productos petroquímicos: armonizada, basada en la exergía y ajustada al riesgo. Una cifra por producto y planta que se puede comparar entre países, con su incertidumbre declarada y una clase de la A a la G.</p>
+  </div><img src="/assets/img/towers.webp" alt="" fetchpriority="high" width="2400" height="1125"></section>
+
+<section class="band"><div class="wrap two">
+  <div><p class="eyebrow" data-i="q_k">La pregunta</p><h2 data-i="q_h">¿Cuánto carbono lleva este producto en comparación con el resto del mundo?</h2><div class="panel side"><img src="/assets/img/world.svg" alt="" loading="lazy"></div></div>
+  <div><p class="lead" data-i="q_p">Las huellas de carbono de un mismo producto varían según los límites del sistema, el sistema energético, el tratamiento de los coproductos y la calidad de los datos. CIPHER fija cada una de estas elecciones para que una tonelada de amoníaco, urea o metanol de una planta se pueda comparar de forma justa con la de otros productores.</p></div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="s_k">Cómo funciona</p>
+  <h2 data-i="s_h">Seis pasos del inventario a la clase</h2>
+  <div class="gallery" tabindex="0">
+    <div class="step"><h3 data-i="s1_h">Inventario</h3><p data-i="s1_p">Entradas y emisiones de la planta por kg de producto, de la cuna a la puerta, a partir de datos de proceso y bases de datos de ciclo de vida (IPCC AR6 GWP100).</p></div>
+    <div class="step"><h3 data-i="s2_h">Término de mezcla energética</h3><p data-i="s2_p">Cada entrada de energía se evalúa con factores de referencia nacionales y mundiales, para separar la planta de la red eléctrica y el suministro de gas de su país.</p></div>
+    <div class="step"><h3 data-i="s3_h">Coproductos</h3><p data-i="s3_p">El vapor y otros coproductos de los complejos integrados se reparten por exergía; la expansión del sistema y la opción sin asignación sirven de comprobación.</p></div>
+    <div class="step"><h3 data-i="s4_h">Incertidumbre</h3><p data-i="s4_p">Las puntuaciones de calidad de los datos se convierten en distribuciones de probabilidad; una simulación de Monte Carlo da el rango de cada resultado.</p></div>
+    <div class="step"><h3 data-i="s5_h">Referencia mundial</h3><p data-i="s5_p">Una muestra armonizada de productores comerciales del mismo producto, un valor por estudio, procedente de bases de datos y de la literatura.</p></div>
+    <div class="step"><h3 data-i="s6_h">Clase e índice compuesto</h3><p data-i="s6_p">El percentil de la planta fija su clase de la A a la G; un índice compuesto añade la parte renovable, la retención de carbono y la eficiencia exergética.</p></div>
+  </div>
+  <div class="arrows"><button type="button" data-go="-1" aria-label="Anterior" data-a="prev">‹</button><button type="button" data-go="1" aria-label="Siguiente" data-a="next">›</button></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <p class="eyebrow" data-i="r_k">Valor ajustado al riesgo</p>
+    <h2 data-i="r_h">Las plantas mal documentadas pagan una penalización</h2>
+    <p class="lead" data-i="r_p">El valor de clasificación es la mediana de la intensidad simulada más una parte de su dispersión superior. Los datos medidos reducen la dispersión y bajan el valor; las suposiciones la amplían. Así tratan también los mecanismos de ajuste en frontera los valores por defecto.</p>
+  </div>
+  <div>
+    <div class="panel "><img src="/assets/img/risk.svg" alt="" loading="lazy"></div>
+    <div class="eq">CI = Σ<sub>k</sub> E<sub>k</sub>·EF<sub>k,r</sub> + Σ<sub>j</sub> A<sub>j</sub>·EF<sub>j</sub><br>CI<sub>U</sub> = P50(CI) + λ · [P95(CI) − P50(CI)],&nbsp; λ = 0.5</div>
+    <p class="note" data-i="r_n">E: portadores de energía por kg de producto; EF: sus factores de emisión en la región r; A: otras actividades (emisiones directas, productos químicos, catalizadores).</p>
+  </div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="c_k">Complejos integrados</p>
+  <h2 data-i="c_h">Tres formas de tratar un coproducto</h2>
+  <div class="methods stagger">
+    <div class="card"><div class="panel"><img src="/assets/img/coA.svg" alt="" loading="lazy"></div><span class="tag">A</span><h3 data-i="c1_h">Sin asignación</h3><p data-i="c1_p">Toda la carga se queda en el producto principal. Es un límite superior.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/coB.svg" alt="" loading="lazy"></div><span class="tag">B</span><h3 data-i="c2_h">Asignación por exergía</h3><p data-i="c2_p">La carga se reparte según el potencial de trabajo de cada salida. Es el caso central.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/coC.svg" alt="" loading="lazy"></div><span class="tag">C</span><h3 data-i="c3_h">Expansión del sistema</h3><p data-i="c3_p">Al producto principal se le descuenta lo que el coproducto sustituye. Es una comprobación.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <p class="eyebrow" data-i="ro_k">Robustez</p>
+    <h2 data-i="ro_h">Una clase que puede defender</h2>
+    <p class="lead" data-i="ro_p">Antes de comunicar una clase, CIPHER comprueba con qué facilidad podría cambiar. Las mismas pruebas se hacen para cada planta y cada versión del índice.</p>
+    <div class="panel side"><img src="/assets/img/robust.svg" alt="" loading="lazy"></div>
+  </div>
+  <ul class="ticks">
+    <li data-i="ro_1">La sensibilidad global (Sobol y Morris) muestra qué entradas determinan el resultado: el suministro de gas, las emisiones directas, la regla de coproductos o el peso del riesgo.</li>
+    <li data-i="ro_2">Una matriz de elecciones metodológicas recalcula la clase con todas las combinaciones de asignación, peso del riesgo y factores de energía.</li>
+    <li data-i="ro_3">El análisis estocástico de aceptabilidad multicriterio convierte la incertidumbre en una probabilidad para cada clase, de modo que una planta cercana al límite de una clase se muestra como tal.</li>
+    <li data-i="ro_4">Las pruebas de exclusión uno a uno retiran por turno cada productor de referencia para comprobar que ningún estudio decide la clase por sí solo.</li>
+  </ul>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="sc_k">Escenarios</p>
+  <h2 data-i="sc_h">Rutas hasta 2050, medida a medida</h2>
+  <p class="lead" data-i="sc_p">CIPHER es también una herramienta de planificación. Se añaden al modelo de la planta siete palancas de descarbonización, cada una como parte de la actividad, y se combinan en rutas. Cada ruta pasa por la misma simulación de Monte Carlo y la misma clasificación que la planta actual.</p>
+  <div class="panel wide"><img src="/assets/img/pathways.svg" alt="" loading="lazy"></div>
+  <div class="steps">
+    <div class="step"><h3 data-i="sc1_h">Eficiencia y electricidad renovable</h3><p data-i="sc1_p">Eficiencia energética; una red nacional más limpia y suministro solar y eólico propio, incluida la fotovoltaica en cubierta.</p></div>
+    <div class="step"><h3 data-i="sc2_h">Calor e hidrógeno renovables</h3><p data-i="sc2_p">Vapor eléctrico o renovable; hidrógeno electrolítico para amoníaco y e-metanol.</p></div>
+    <div class="step"><h3 data-i="sc3_h">Captura de carbono, biomasa y metano</h3><p data-i="sc3_p">Captura de CO2 de proceso y de gases de combustión, con un balance de masa entre amoníaco y urea; biomasa como materia prima complementaria; reducción de las fugas de metano aguas arriba.</p></div>
+  </div>
+  <div class="methods stagger">
+    <div class="card"><span class="tag">2025 · 2030</span><h3 data-i="pw1_h">Situación actual y política nacional</h3><p data-i="pw1_p">La planta de hoy y después las medidas ya incluidas en los planes nacionales: pasos útiles en cualquier caso en eficiencia, metano y red eléctrica.</p></div>
+    <div class="card"><span class="tag">2040</span><h3 data-i="pw2_h">Renovación</h3><p data-i="pw2_p">Captura, vapor renovable y una primera parte de hidrógeno verde en las unidades existentes.</p></div>
+    <div class="card"><span class="tag">2050</span><h3 data-i="pw3_h">Liderada por renovables</h3><p data-i="pw3_p">Gran suministro solar y eólico, mayoría de hidrógeno verde y captura profunda.</p></div>
+  </div>
+  <p class="note" data-i="sc_n">Resultados: el cambio en la intensidad de carbono y la clase, el efecto marginal de cada palanca (valores de Shapley y pruebas de un factor cada vez), una hoja de ruta por fases y el potencial de mitigación de cada medida. Los coproductos se tratan con asignación por exergía, con la expansión del sistema como comprobación.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow" data-i="ml_k">Aprendizaje automático</p>
+  <h2 data-i="ml_h">Respuestas rápidas, contrastadas con la literatura</h2>
+  <div class="panel wide"><img src="/assets/img/ml.svg" alt="" loading="lazy"></div>
+  <div class="methods stagger">
+    <div class="card"><span class="tag" data-i="ml1_t">Modelo sustituto</span><h3 data-i="ml1_h">Escenarios al instante</h3><p data-i="ml1_p">Un modelo híbrido combina las ecuaciones exactas de las palancas con un proceso gaussiano entrenado con la simulación de Monte Carlo completa. Devuelve la mediana, el percentil superior y la clase de cualquier ajuste de las palancas en una fracción de segundo, para que la aplicación explore rutas en directo.</p></div>
+    <div class="card"><span class="tag" data-i="ml2_t">Modelo de la literatura</span><h3 data-i="ml2_h">Lo que predice la evidencia publicada</h3><p data-i="ml2_p">Un segundo modelo se entrena con intensidades de carbono armonizadas de 72 estudios revisados por pares sobre amoníaco, urea y metanol (183 casos, 2016–2026). Predice la intensidad de una planta a partir de su proceso, su fuente de electricidad y la captura, y contrasta el resultado propio de la planta con la literatura.</p></div>
+    <div class="card"><span class="tag" data-i="ml3_t">Validación</span><h3 data-i="ml3_h">Probado con datos no vistos</h3><p data-i="ml3_p">El modelo sustituto se evalúa con escenarios que no se usaron para entrenarlo; el de la literatura, con estudios completos que se excluyen de uno en uno. Se prefieren modelos sencillos e interpretables cuando predicen tan bien como las redes neuronales.</p></div>
+  </div>
+</div></section>
+
+<section class="band grey"><div class="wrap two">
+  <div><p class="eyebrow" data-i="rel_k">Publicación</p><h2 data-i="rel_h">Código abierto, datos de planta protegidos</h2><div class="panel side"><img src="/assets/img/release.svg" alt="" loading="lazy"></div></div>
+  <div>
+    <ul class="ticks">
+      <li data-i="rel_1">El artículo del método está en preparación; los resultados se publicarán allí primero.</li>
+      <li data-i="rel_2">El paquete de Python y los datos de referencia se publicarán con el artículo, el código con licencia MIT y los datos con CC BY 4.0, con un DOI citable.</li>
+      <li data-i="rel_3">Los datos de planta son confidenciales y solo se comparten con el permiso de los operadores.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2 data-i="co_h">Trabaje con nosotros</h2>
+  <p class="lead" data-i="co_p">Para colaboraciones, pilotos y acuerdos de datos, escríbanos por LinkedIn.</p>
+  <div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span dir="ltr">© 2026 CarbonPortrait</span>
+  <div class="links"><a href="/es/cbam-ammonia-urea.html" data-i="cp_more">Guía: el CBAM para el amoníaco y la urea</a><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
+</div></footer>
+<script src="/assets/motion.js"></script>
+</body>
+</html>

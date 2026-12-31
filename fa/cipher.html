@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--head-->
+<title>CIPHER: شاخص شدت کربن از A تا G | CarbonPortrait</title>
+<meta name="description" content="شاخص CIPHER چگونه به واحدهای آمونیاک، اوره و متانول کلاس A تا G می‌دهد: موجودی از گهواره تا دروازه، تخصیص اگزرژی، عدم قطعیت و بنچمارک جهانی.">
+<link rel="canonical" href="https://carbonportrait.com/fa/cipher.html">
+<link rel="alternate" hreflang="en" href="https://carbonportrait.com/cipher.html">
+<link rel="alternate" hreflang="es" href="https://carbonportrait.com/es/cipher.html">
+<link rel="alternate" hreflang="fa" href="https://carbonportrait.com/fa/cipher.html">
+<link rel="alternate" hreflang="x-default" href="https://carbonportrait.com/cipher.html">
+<meta property="og:site_name" content="CarbonPortrait">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://carbonportrait.com/fa/cipher.html">
+<meta property="og:title" content="CIPHER: شاخص شدت کربن از A تا G | CarbonPortrait">
+<meta property="og:description" content="شاخص CIPHER چگونه به واحدهای آمونیاک، اوره و متانول کلاس A تا G می‌دهد: موجودی از گهواره تا دروازه، تخصیص اگزرژی، عدم قطعیت و بنچمارک جهانی.">
+<meta property="og:image" content="https://carbonportrait.com/assets/og/cipher-fa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CIPHER: شاخص شدت کربن از A تا G">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://carbonportrait.com/#organization","name":"CarbonPortrait","url":"https://carbonportrait.com/","logo":"https://carbonportrait.com/assets/logo-512.png","sameAs":["https://github.com/carbontwin-lab"],"founder":{"@type":"Person","name":"Pouria Javaheri","sameAs":["https://www.linkedin.com/in/pouriajavaheri","https://scholar.google.com/citations?user=QB3zin8AAAAJ"]}},{"@type":"Article","headline":"CIPHER: شاخص شدت کربن از A تا G","description":"شاخص CIPHER چگونه به واحدهای آمونیاک، اوره و متانول کلاس A تا G می‌دهد: موجودی از گهواره تا دروازه، تخصیص اگزرژی، عدم قطعیت و بنچمارک جهانی.","inLanguage":"fa","mainEntityOfPage":"https://carbonportrait.com/fa/cipher.html","image":"https://carbonportrait.com/assets/og/cipher-fa.jpg","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://carbonportrait.com/#organization"},"publisher":{"@id":"https://carbonportrait.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CarbonPortrait","item":"https://carbonportrait.com/fa/"},{"@type":"ListItem","position":2,"name":"CIPHER: شاخص شدت کربن از A تا G","item":"https://carbonportrait.com/fa/cipher.html"}]}]}</script>
+<!--/head-->
+<meta name="claude:search" content="Method page of the CIPHER carbon-intensity index for petrochemical products by CarbonPortrait. Explains the question it answers, the six steps of the calculation, the uncertainty-adjusted formula, co-product treatments, the A to G classes, robustness tests, decarbonisation scenarios, machine-learning models and the release plan for code and data. In English, Spanish and Persian, light and dark.">
+<link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t}catch(e){}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/fa/"><img src="/assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <nav class="nav" id="nav" aria-label="اصلی" data-a="main">
+    <a href="/fa/#approach" data-i="nav_approach">رویکرد</a>
+    <a href="/fa/cipher.html" aria-current="page" data-i="nav_cipher">شاخص CIPHER</a>
+    <a href="/fa/#tools" data-i="nav_tools">ابزارها</a>
+    <a href="/fa/#team" data-i="nav_team">تیم</a>
+    <a href="#contact" data-i="nav_contact">تماس</a>
+  </nav>
+  <div class="lang" role="group" aria-label="زبان" data-a="lang"><a href="/cipher.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="/es/cipher.html" hreflang="es" lang="es" title="Español" data-lang="es">ES</a><a href="/fa/cipher.html" hreflang="fa" lang="fa" title="فارسی" data-lang="fa" aria-current="true">فا</a></div>
+  <button class="mode" type="button" aria-pressed="false" aria-label="حالت تیره" data-a="dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="منو" data-a="menu"><i></i><i></i></button>
+</div></header>
+
+<main>
+<section class="opener"><div class="say">
+    <p class="eyebrow" data-i="cp_tag">روش · مقاله در دست نگارش</p>
+    <h1 data-i="cp_h">CIPHER</h1>
+    <p data-i="cp_p">شدت کربن محصولات پتروشیمی — هماهنگ‌شده، مبتنی بر اگزرژی و تعدیل‌شده با ریسک. یک عدد برای هر محصول و واحد که میان کشورها قابل مقایسه است، با عدم قطعیت اعلام‌شده و کلاسی از A تا G.</p>
+  </div><img src="/assets/img/towers.webp" alt="" fetchpriority="high" width="2400" height="1125"></section>
+
+<section class="band"><div class="wrap two">
+  <div><p class="eyebrow" data-i="q_k">پرسش</p><h2 data-i="q_h">این محصول در مقایسه با جهان چقدر کربن‌بر است؟</h2><div class="panel side"><img src="/assets/img/world.svg" alt="" loading="lazy"></div></div>
+  <div><p class="lead" data-i="q_p">ردپای کربن یک محصول با مرز سیستم، سیستم انرژی، نحوهٔ محاسبهٔ هم‌محصولات و کیفیت داده تغییر می‌کند. CIPHER هر یک از این انتخاب‌ها را تثبیت می‌کند تا یک تن آمونیاک، اوره یا متانول از یک واحد، منصفانه با تولیدکنندگان دیگر کشورها مقایسه شود.</p></div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="s_k">روش کار</p>
+  <h2 data-i="s_h">شش گام از موجودی تا کلاس</h2>
+  <div class="gallery" tabindex="0">
+    <div class="step"><h3 data-i="s1_h">موجودی</h3><p data-i="s1_p">ورودی‌ها و انتشار واحد به ازای هر کیلوگرم محصول، از گهواره تا دروازه، بر پایهٔ دادهٔ فرایند و پایگاه‌های چرخهٔ عمر (IPCC AR6 GWP100).</p></div>
+    <div class="step"><h3 data-i="s2_h">اثر ترکیب انرژی</h3><p data-i="s2_p">هر ورودی انرژی یک بار با ضرایب ملی و یک بار با ضرایب مرجع جهانی سنجیده می‌شود تا اثر واحد از شبکهٔ برق و تأمین گاز کشور جدا شود.</p></div>
+    <div class="step"><h3 data-i="s3_h">هم‌محصولات</h3><p data-i="s3_p">بخار و دیگر هم‌محصولات مجتمع‌های یکپارچه بر پایهٔ اگزرژی تقسیم می‌شوند؛ گسترش مرز سیستم و حالت بدون تخصیص به‌عنوان بررسی محاسبه می‌شوند.</p></div>
+    <div class="step"><h3 data-i="s4_h">عدم قطعیت</h3><p data-i="s4_p">امتیاز کیفیت داده به توزیع احتمال تبدیل می‌شود و شبیه‌سازی مونت‌کارلو بازهٔ هر نتیجه را می‌دهد.</p></div>
+    <div class="step"><h3 data-i="s5_h">بنچمارک جهانی</h3><p data-i="s5_p">نمونهٔ هماهنگ‌شده‌ای از تولیدکنندگان تجاری همان محصول، یک مقدار از هر مطالعه، از پایگاه‌های داده و مقالات.</p></div>
+    <div class="step"><h3 data-i="s6_h">کلاس و شاخص ترکیبی</h3><p data-i="s6_p">صدک واحد کلاس آن را از A تا G تعیین می‌کند؛ شاخص ترکیبی سهم انرژی تجدیدپذیر، نگهداشت کربن و کارایی اگزرژی را می‌افزاید.</p></div>
+  </div>
+  <div class="arrows"><button type="button" data-go="-1" aria-label="قبلی" data-a="prev">‹</button><button type="button" data-go="1" aria-label="بعدی" data-a="next">›</button></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <p class="eyebrow" data-i="r_k">مقدار تعدیل‌شده با ریسک</p>
+    <h2 data-i="r_h">واحدی که دادهٔ مستند ندارد جریمه می‌شود</h2>
+    <p class="lead" data-i="r_p">مقدار رتبه‌بندی، میانهٔ شدت کربن شبیه‌سازی‌شده به‌علاوهٔ بخشی از پراکندگی بالای آن است. دادهٔ اندازه‌گیری‌شده پراکندگی را کم و مقدار را پایین می‌آورد؛ حدس آن را زیاد می‌کند. این همان منطقی است که سازوکارهای تنظیم مرزی با مقادیر پیش‌فرض دارند.</p>
+  </div>
+  <div>
+    <div class="panel "><img src="/assets/img/risk.svg" alt="" loading="lazy"></div>
+    <div class="eq">CI = Σ<sub>k</sub> E<sub>k</sub>·EF<sub>k,r</sub> + Σ<sub>j</sub> A<sub>j</sub>·EF<sub>j</sub><br>CI<sub>U</sub> = P50(CI) + λ · [P95(CI) − P50(CI)],&nbsp; λ = 0.5</div>
+    <p class="note" data-i="r_n">E: حامل‌های انرژی به ازای هر کیلوگرم محصول؛ EF: ضرایب انتشار آن‌ها در منطقهٔ r؛ A: سایر فعالیت‌ها (انتشار مستقیم، مواد شیمیایی، کاتالیست).</p>
+  </div>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="c_k">مجتمع‌های یکپارچه</p>
+  <h2 data-i="c_h">سه روش برای محاسبهٔ هم‌محصول</h2>
+  <div class="methods stagger">
+    <div class="card"><div class="panel"><img src="/assets/img/coA.svg" alt="" loading="lazy"></div><span class="tag">A</span><h3 data-i="c1_h">بدون تخصیص</h3><p data-i="c1_p">همهٔ بار روی محصول اصلی می‌ماند. کران بالا.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/coB.svg" alt="" loading="lazy"></div><span class="tag">B</span><h3 data-i="c2_h">تخصیص اگزرژی</h3><p data-i="c2_p">بار بر پایهٔ توان کاری هر خروجی تقسیم می‌شود. حالت مرکزی.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/coC.svg" alt="" loading="lazy"></div><span class="tag">C</span><h3 data-i="c3_h">گسترش مرز سیستم</h3><p data-i="c3_p">محصول اصلی به اندازهٔ آنچه هم‌محصول جایگزین می‌کند اعتبار می‌گیرد. برای بررسی.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <p class="eyebrow" data-i="ro_k">استواری</p>
+    <h2 data-i="ro_h">کلاسی که بتوان از آن دفاع کرد</h2>
+    <p class="lead" data-i="ro_p">پیش از گزارش هر کلاس، CIPHER می‌آزماید که آن کلاس تا چه اندازه ممکن است تغییر کند. همین آزمون‌ها برای هر واحد و هر نسخهٔ شاخص اجرا می‌شوند.</p>
+    <div class="panel side"><img src="/assets/img/robust.svg" alt="" loading="lazy"></div>
+  </div>
+  <ul class="ticks">
+    <li data-i="ro_1">تحلیل حساسیت سراسری (سوبول و موریس) نشان می‌دهد کدام ورودی‌ها نتیجه را تعیین می‌کنند: تأمین گاز، انتشار مستقیم، قاعدهٔ هم‌محصول یا وزن ریسک.</li>
+    <li data-i="ro_2">شبکه‌ای از انتخاب‌های روش‌شناختی، کلاس را برای همهٔ ترکیب‌های تخصیص، وزن ریسک و ضرایب انرژی دوباره محاسبه می‌کند.</li>
+    <li data-i="ro_3">تحلیل پذیرش‌پذیری چندمعیارهٔ تصادفی (SMAA) عدم قطعیت را به احتمال هر کلاس تبدیل می‌کند تا واحدی که نزدیک مرز کلاس است همین‌گونه نمایش داده شود.</li>
+    <li data-i="ro_4">آزمون حذف یکی‌یکی، هر تولیدکنندهٔ مرجع را به نوبت کنار می‌گذارد تا روشن شود هیچ مطالعهٔ منفردی کلاس را تعیین نمی‌کند.</li>
+  </ul>
+</div></section>
+
+<section class="band grey"><div class="wrap">
+  <p class="eyebrow" data-i="sc_k">سناریوها</p>
+  <h2 data-i="sc_h">مسیرهای تا ۲۰۵۰، اقدام به اقدام</h2>
+  <p class="lead" data-i="sc_p">CIPHER ابزار برنامه‌ریزی نیز هست. هفت اهرم کربن‌زدایی، هر یک به‌صورت سهمی از فعالیت، به مدل واحد افزوده و در قالب مسیرها ترکیب می‌شوند. هر مسیر با همان شبیه‌سازی مونت‌کارلو و طبقه‌بندیِ واحد کنونی ارزیابی می‌شود.</p>
+  <div class="panel wide"><img src="/assets/img/pathways.svg" alt="" loading="lazy"></div>
+  <div class="steps">
+    <div class="step"><h3 data-i="sc1_h">بهره‌وری و برق تجدیدپذیر</h3><p data-i="sc1_p">بهره‌وری انرژی؛ شبکهٔ برق پاک‌تر و تأمین اختصاصی خورشیدی و بادی، از جمله فتوولتائیک پشت‌بامی.</p></div>
+    <div class="step"><h3 data-i="sc2_h">گرما و هیدروژن تجدیدپذیر</h3><p data-i="sc2_p">بخار برقی یا تجدیدپذیر؛ هیدروژن الکترولیتی برای آمونیاک و متانول الکترونیکی.</p></div>
+    <div class="step"><h3 data-i="sc3_h">جذب کربن، زیست‌توده و متان</h3><p data-i="sc3_p">جذب CO2 فرایندی و دودکش با موازنهٔ جرمی میان آمونیاک و اوره؛ خوراک هم‌زمان زیست‌توده؛ کاهش نشت متان بالادستی.</p></div>
+  </div>
+  <div class="methods stagger">
+    <div class="card"><span class="tag">2025 · 2030</span><h3 data-i="pw1_h">وضع موجود و سیاست ملی</h3><p data-i="pw1_p">واحد امروز، سپس اقدام‌هایی که در برنامه‌های ملی آمده‌اند: گام‌های بی‌پشیمانی در بهره‌وری، متان و شبکهٔ برق.</p></div>
+    <div class="card"><span class="tag">2040</span><h3 data-i="pw2_h">نوسازی</h3><p data-i="pw2_p">جذب کربن، بخار تجدیدپذیر و سهم نخست هیدروژن سبز در واحدهای موجود.</p></div>
+    <div class="card"><span class="tag">2050</span><h3 data-i="pw3_h">تجدیدپذیر-محور</h3><p data-i="pw3_p">تأمین گستردهٔ خورشیدی و بادی، هیدروژن سبز در بیشتر تولید و جذب عمیق کربن.</p></div>
+  </div>
+  <p class="note" data-i="sc_n">خروجی‌ها: تغییر شدت کربن و کلاس، اثر نهایی هر اهرم (مقادیر شپلی و آزمون یک‌به‌یک)، نقشهٔ راه مرحله‌ای و پتانسیل کاهش هر اقدام. هم‌محصول‌ها با تخصیص اگزرژی و بسط سیستم به‌عنوان آزمون کنترلی بررسی می‌شوند.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow" data-i="ml_k">یادگیری ماشین</p>
+  <h2 data-i="ml_h">پاسخ سریع، سنجیده با مطالعات منتشرشده</h2>
+  <div class="panel wide"><img src="/assets/img/ml.svg" alt="" loading="lazy"></div>
+  <div class="methods stagger">
+    <div class="card"><span class="tag" data-i="ml1_t">مدل جایگزین</span><h3 data-i="ml1_h">سناریوهای آنی</h3><p data-i="ml1_p">مدلی ترکیبی، معادله‌های دقیق اهرم‌ها را با فرایند گاوسیِ آموزش‌دیده روی شبیه‌سازی کامل مونت‌کارلو جفت می‌کند. میانه، صدک بالا و کلاس هر ترکیب اهرم را در کسری از ثانیه می‌دهد تا اپلیکیشن بتواند مسیرها را زنده بررسی کند.</p></div>
+    <div class="card"><span class="tag" data-i="ml2_t">مدل ادبیات</span><h3 data-i="ml2_h">آنچه شواهد منتشرشده پیش‌بینی می‌کنند</h3><p data-i="ml2_p">مدل دوم روی شدت‌های کربن هماهنگ‌شده از ۷۲ مطالعهٔ داوری‌شده دربارهٔ آمونیاک، اوره و متانول (۱۸۳ مورد، ۲۰۱۶ تا ۲۰۲۶) آموزش دیده است. شدت کربن یک واحد را از مسیر تولید، منبع برق و جذب کربن پیش‌بینی می‌کند و نتیجهٔ خود واحد را در برابر ادبیات می‌سنجد.</p></div>
+    <div class="card"><span class="tag" data-i="ml3_t">اعتبارسنجی</span><h3 data-i="ml3_h">آزموده روی دادهٔ ندیده</h3><p data-i="ml3_p">مدل جایگزین روی سناریوهایی که در آموزش نبوده‌اند ارزیابی می‌شود و مدل ادبیات با کنار گذاشتن هر مطالعه به‌طور کامل، یکی‌یکی. هرجا مدل‌های ساده و تفسیرپذیر به خوبی شبکه‌های عصبی پیش‌بینی کنند، همان‌ها ترجیح داده می‌شوند.</p></div>
+  </div>
+</div></section>
+
+<section class="band grey"><div class="wrap two">
+  <div><p class="eyebrow" data-i="rel_k">انتشار</p><h2 data-i="rel_h">کد باز، دادهٔ واحدها محفوظ</h2><div class="panel side"><img src="/assets/img/release.svg" alt="" loading="lazy"></div></div>
+  <div>
+    <ul class="ticks">
+      <li data-i="rel_1">مقالهٔ روش در دست نگارش است و نتایج نخست در آن منتشر می‌شود.</li>
+      <li data-i="rel_2">بستهٔ پایتون و دادهٔ بنچمارک همراه با مقاله منتشر می‌شوند؛ کد با مجوز MIT و داده با CC BY 4.0، همراه با DOI قابل ارجاع.</li>
+      <li data-i="rel_3">دادهٔ سطح واحد محرمانه می‌ماند و فقط با اجازهٔ بهره‌برداران در اختیار قرار می‌گیرد.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2 data-i="co_h">همکاری با ما</h2>
+  <p class="lead" data-i="co_p">برای همکاری، پروژهٔ آزمایشی یا مشارکت داده، در لینکدین با ما در تماس باشید.</p>
+  <div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span dir="ltr">© 2026 CarbonPortrait</span>
+  <div class="links"><a href="/fa/cbam-ammonia-urea.html" data-i="cp_more">راهنما: CBAM برای آمونیاک و اوره</a><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
+</div></footer>
+<script src="/assets/motion.js"></script>
+</body>
+</html>

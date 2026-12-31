@@ -12,7 +12,7 @@ html[lang=fa]{--font:Vazirmatn,Inter,system-ui,sans-serif;--tight:0}
 html{scroll-padding-top:52px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
 html[lang=fa] body{line-height:1.85}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:var(--tight);text-wrap:balance}
@@ -40,14 +40,14 @@ html[lang=fa] .lead{line-height:1.85}
 .nav a{color:#e8e8ed;opacity:.85;font-size:13px;line-height:48px;white-space:nowrap}
 .nav a:hover,.nav a[aria-current]{opacity:1;color:#fff;text-decoration:none}
 .lang{display:flex;gap:2px}
-.lang button{border:0;background:none;color:#a1a1a6;font:500 13px/1 var(--font);padding:0 10px;height:28px;border-radius:14px;cursor:pointer}
-.lang button[aria-pressed=true]{background:#424245;color:#fff}
+.lang a{display:grid;place-items:center;color:#a1a1a6;font:500 13px/1 var(--font);padding:0 10px;height:28px;border-radius:14px}.lang a:hover{color:#fff;text-decoration:none}
+.lang a[aria-current]{background:#424245;color:#fff}
 .mode{display:grid;place-items:center;width:32px;height:32px;margin-inline-start:-10px;border:0;border-radius:50%;background:none;color:#d2d2d7;cursor:pointer}.mode:hover{color:#fff;background:#424245}
 .sun{display:none}.is-dark .sun{display:inline}.is-dark .moon{display:none}
 .menu{display:none}
 @media(max-width:734px){
   .mode{width:44px;height:44px;margin-inline:auto -16px}
-  .lang{display:none}.nav.open+.lang{display:flex;gap:8px;position:absolute;inset-inline-start:24px;top:calc(100dvh - 92px)}.lang button{height:44px;border-radius:22px;padding:0 18px;font-size:16px}
+  .lang{display:none}.nav.open+.lang{display:flex;gap:8px;position:absolute;inset-inline-start:24px;top:calc(100dvh - 92px)}.lang a{height:44px;border-radius:22px;padding:0 18px;font-size:16px}
   .menu{display:grid;gap:7px;place-content:center;width:44px;height:44px;margin-inline-end:-12px;border:0;background:none;cursor:pointer}
   .menu i{width:18px;height:1.5px;background:#f5f5f7;transition:transform .3s var(--ease)}
   .menu[aria-expanded=true] i:first-child{transform:translateY(4.25px) rotate(45deg)}.menu[aria-expanded=true] i:last-child{transform:translateY(-4.25px) rotate(-45deg)}
@@ -201,3 +201,21 @@ html[lang=fa] ul.ticks li{line-height:1.85}
 /* running text is justified in every language and size; centred blocks keep a centred last line. Headings, labels and buttons are not. */
 p:not(.eyebrow),.feats li,ul.ticks li{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3;text-wrap:wrap}
 :is(.mid,.contact) .lead,.say p:not(.eyebrow){text-align-last:center}
+
+/* guide */
+.article{padding:clamp(56px,7vw,104px) 0 clamp(72px,10vw,150px)}
+.article .wrap{max-width:calc(720px + 2*max(4vw,20px))}
+.article h1{font-size:clamp(36px,5vw,60px)}
+.article .lead{max-width:none}
+.article h2{font-size:clamp(26px,2.8vw,34px);max-width:none;margin:clamp(48px,6vw,72px) 0 16px}
+.article h2.small{font-size:21px}
+.article p:not([class]){font-size:clamp(17px,1.4vw,19px);margin-top:16px}
+.article ul.ticks li{font-size:clamp(17px,1.4vw,19px);padding:14px 0}
+.table{overflow-x:auto;margin-top:24px}
+.table table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45;text-align:start}
+.table :is(th,td){border-top:1px solid var(--line);padding:14px 16px 14px 0;padding-inline:0 16px;vertical-align:top;text-align:start;font-weight:400}
+.table thead :is(th,td){border-top:0;color:var(--teal);font-weight:600;font-size:14px}
+.table tbody th{font-weight:600}
+.years td{white-space:nowrap}.years th{width:34%}
+.years i{display:inline-block;vertical-align:middle;height:8px;width:calc(var(--w)*.72);margin-inline-end:12px;border-radius:4px;background:#14A098}
+.sources{margin:0;padding-inline-start:20px;font-size:15px;line-height:1.5}.sources li{margin-top:8px}

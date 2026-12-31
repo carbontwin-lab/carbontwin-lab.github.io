@@ -3,28 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CarbonPortrait</title>
-<meta name="claude:search" content="Website of CarbonPortrait, a research venture building carbon-intensity indices, life cycle assessment and exergy tools for the process industries. Visitors read the mission, the monitor-predict-optimise-evidence approach, the CIPHER index, the tools and how to get in touch. Black hero with a large 3D process plant that turns into its line-drawn digital twin on scroll, big centred headlines, rounded tiles; in English, Spanish and Persian, light and dark.">
-<meta name="description" content="CarbonPortrait: industrial carbon intelligence — carbon-intensity indices, LCA and exergy tools for petrochemicals and energy-intensive industry.">
+<!--head-->
+<title>Carbon intensity of ammonia, urea and methanol | CarbonPortrait</title>
+<meta name="description" content="Measure the carbon footprint of ammonia, urea and methanol plants, compare it with producers worldwide, prepare CBAM data and find the cheapest cuts.">
 <link rel="canonical" href="https://carbonportrait.com/">
+<link rel="alternate" hreflang="en" href="https://carbonportrait.com/">
+<link rel="alternate" hreflang="es" href="https://carbonportrait.com/es/">
+<link rel="alternate" hreflang="fa" href="https://carbonportrait.com/fa/">
+<link rel="alternate" hreflang="x-default" href="https://carbonportrait.com/">
+<meta property="og:site_name" content="CarbonPortrait">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://carbonportrait.com/">
-<link rel="icon" href="assets/logo.svg?v=2" type="image/svg+xml">
+<meta property="og:title" content="Carbon intensity of ammonia, urea and methanol | CarbonPortrait">
+<meta property="og:description" content="Measure the carbon footprint of ammonia, urea and methanol plants, compare it with producers worldwide, prepare CBAM data and find the cheapest cuts.">
+<meta property="og:image" content="https://carbonportrait.com/assets/og/home-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Industrial carbon intelligence">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://carbonportrait.com/#organization","name":"CarbonPortrait","url":"https://carbonportrait.com/","logo":"https://carbonportrait.com/assets/logo-512.png","sameAs":["https://github.com/carbontwin-lab"],"founder":{"@type":"Person","name":"Pouria Javaheri","sameAs":["https://www.linkedin.com/in/pouriajavaheri","https://scholar.google.com/citations?user=QB3zin8AAAAJ"]}},{"@type":"WebSite","@id":"https://carbonportrait.com/#website","name":"CarbonPortrait","url":"https://carbonportrait.com/","inLanguage":["en","es","fa"],"publisher":{"@id":"https://carbonportrait.com/#organization"}}]}</script>
+<!--/head-->
+<meta name="claude:search" content="Website of CarbonPortrait, a research venture building carbon-intensity indices, life cycle assessment and exergy tools for the process industries. Visitors read the mission, the monitor-predict-optimise-evidence approach, the CIPHER index, the tools and how to get in touch. Black hero with a large 3D process plant that turns into its line-drawn digital twin on scroll, big centred headlines, rounded tiles; in English, Spanish and Persian, light and dark.">
+<link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t}catch(e){}}</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t;const l=localStorage.getItem("ct-lang")||(navigator.language||"").slice(0,2);if(r.lang==="en"&&(l==="es"||l==="fa"))location.replace("/"+l+"/"+location.hash)}catch(e){}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
   <nav class="nav" id="nav" aria-label="Main" data-a="main">
     <a href="#approach" data-i="nav_approach">Approach</a>
-    <a href="cipher.html" data-i="nav_cipher">CIPHER index</a>
+    <a href="/cipher.html" data-i="nav_cipher">CIPHER index</a>
     <a href="#tools" data-i="nav_tools">Tools</a>
     <a href="#team" data-i="nav_team">Team</a>
     <a href="#contact" data-i="nav_contact">Contact</a>
   </nav>
-  <div class="lang" role="group" aria-label="Language" data-a="lang"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="es" aria-pressed="false">ES</button><button data-lang="fa" aria-pressed="false">فا</button></div>
+  <div class="lang" role="group" aria-label="Language" data-a="lang"><a href="/" hreflang="en" lang="en" title="English" data-lang="en" aria-current="true">EN</a><a href="/es/" hreflang="es" lang="es" title="Español" data-lang="es">ES</a><a href="/fa/" hreflang="fa" lang="fa" title="فارسی" data-lang="fa">فا</a></div>
   <button class="mode" type="button" aria-pressed="false" aria-label="Dark mode" data-a="dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-a="menu"><i></i><i></i></button>
 </div></header>
@@ -34,11 +54,11 @@
   <div class="say first">
     <h1 data-i="hero_h">Industrial carbon intelligence</h1>
     <p data-i="hero_p">We build the indices, models and tools that tell process plants how carbon-intensive their products really are, how they compare with producers worldwide, and which measures cut emissions at the lowest cost.</p>
-    <div class="cta"><a class="btn primary" href="cipher.html" data-i="hero_b1">Explore the CIPHER index</a><a class="btn ghost" href="#contact" data-i="hero_b2">Work with us</a></div>
+    <div class="cta"><a class="btn primary" href="/cipher.html" data-i="hero_b1">Explore the CIPHER index</a><a class="btn ghost" href="#contact" data-i="hero_b2">Work with us</a></div>
   </div>
   <div class="plant" role="img" aria-label="3D model of a process plant at night, turning into a line drawing of its digital twin" data-a="plant">
-    <picture><source media="(max-width:734px),(orientation:portrait)" srcset="assets/img/plant-m.webp"><img src="assets/img/plant.webp" alt="" fetchpriority="high"></picture>
-    <picture class="twin"><source media="(max-width:734px),(orientation:portrait)" srcset="assets/img/plant-twin-m.webp"><img src="assets/img/plant-twin.webp" alt=""></picture>
+    <picture><source media="(max-width:734px),(orientation:portrait)" srcset="/assets/img/plant-m.webp" width="1200" height="1200"><img src="/assets/img/plant.webp" alt="" fetchpriority="high" width="2560" height="1240"></picture>
+    <picture class="twin"><source media="(max-width:734px),(orientation:portrait)" srcset="/assets/img/plant-twin-m.webp" width="1200" height="1200"><img src="/assets/img/plant-twin.webp" alt="" width="2560" height="1240"></picture>
     <i class="edge"></i>
   </div>
   <div class="say second">
@@ -50,7 +70,7 @@
 <section class="band grey" id="approach"><div class="wrap">
   <h2 class="kick" data-i="ap_k">Approach</h2>
   <div class="bento stagger">
-    <div class="tile w7 pic"><div class="txt"><h3 data-i="m1_h">Monitor</h3><p data-i="m1_p">Stage-by-stage carbon intensity from plant activity data, updated as new months arrive.</p></div><img src="assets/img/columns-day.webp" alt="" loading="lazy"></div>
+    <div class="tile w7 pic"><div class="txt"><h3 data-i="m1_h">Monitor</h3><p data-i="m1_p">Stage-by-stage carbon intensity from plant activity data, updated as new months arrive.</p></div><img src="/assets/img/columns-day.webp" alt="" loading="lazy" width="1400" height="875"></div>
     <div class="tile w5 dark"><div class="txt"><h3 data-i="m2_h">Predict</h3><p data-i="m2_p">Scenarios with uncertainty: gas supply, renewable power, efficiency, capture and markets.</p></div>
       <svg class="art" viewBox="0 0 480 280" aria-hidden="true"><defs><linearGradient id="fa" x1="0" x2="1"><stop offset="0" stop-color="#14A098" stop-opacity="0"/><stop offset="1" stop-color="#7FE0D6" stop-opacity=".55"/></linearGradient></defs>
         <path d="M200 120C290 118 380 70 480 30V262C380 226 290 168 200 120Z" fill="url(#fa)" opacity=".45"/><path d="M200 120C290 126 380 118 480 96V214C380 190 290 146 200 120Z" fill="url(#fa)"/>
@@ -72,7 +92,7 @@
   <p class="eyebrow" data-i="ci_tag">Flagship method</p>
   <h2 class="big" data-i="ci_h">CIPHER: a carbon‑intensity index for petrochemical products</h2>
   <p class="lead" data-i="ci_p">Carbon Intensity of Petrochemicals — Harmonised, Exergy-based, Risk-adjusted. CIPHER rates a plant's product against a harmonised global sample of the same product, with uncertainty built in, and gives it a class from A to G.</p>
-  <div class="cta"><a class="btn primary" href="cipher.html" data-i="ci_b">How CIPHER works</a></div>
+  <div class="cta"><a class="btn primary" href="/cipher.html" data-i="ci_b">How CIPHER works</a></div>
   <div class="classes reveal" role="img" aria-label="Classes A to G" data-a="classes"><div class="chip" style="--c:#1a9641;--h:40%;--i:0"><b>A</b></div><div class="chip" style="--c:#5bb450;--h:51%;--i:1"><b>B</b></div><div class="chip" style="--c:#a6d96a;--h:62%;--i:2"><b>C</b></div><div class="chip" style="--c:#f2d64b;--h:73%;--i:3"><b>D</b></div><div class="chip" style="--c:#fdae61;--h:84%;--i:4"><b>E</b></div><div class="chip" style="--c:#f46d43;--h:95%;--i:5"><b>F</b></div><div class="chip" style="--c:#d73027;--h:106%;--i:6"><b>G</b></div></div>
   <div class="track"></div>
   <div class="ends"><span data-i="cl_a">best 10% of producers</span><span data-i="cl_g">most carbon-intensive 10%</span></div>
@@ -89,9 +109,9 @@
   <p class="eyebrow" data-i="to_k">Tools</p>
   <h2 data-i="to_h">What we are building</h2>
   <div class="grid stagger">
-    <div class="card"><div class="panel"><img src="assets/img/tool_pkg.svg" alt="" loading="lazy"></div><span class="tag" data-i="t1_s">Release with the paper</span><h3 data-i="t1_h">CIPHER Python package</h3><p data-i="t1_p">Open-source engine for the index: inventories, Monte Carlo uncertainty, co-product rules, benchmarks and classes. Code under MIT, data under CC BY 4.0.</p></div>
-    <div class="card"><div class="panel screen"><div><img src="assets/img/plant.webp" alt="" loading="lazy"></div></div><span class="tag" data-i="t2_s">Pilot</span><h3 data-i="t2_h">CarbonPortrait app</h3><p data-i="t2_p">A multilingual decision dashboard for plant and commercial managers: monitoring, scenarios, abatement options and evidence reports.</p></div>
-    <div class="card"><div class="panel"><img src="assets/img/tool_lca.svg" alt="" loading="lazy"></div><span class="tag" data-i="t3_s">Studies</span><h3 data-i="t3_h">LCA and exergy assessments</h3><p data-i="t3_p">Plant-level life cycle and exergy analyses that locate where carbon and useful energy are lost, and what to fix first.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/tool_pkg.svg" alt="" loading="lazy"></div><span class="tag" data-i="t1_s">Release with the paper</span><h3 data-i="t1_h">CIPHER Python package</h3><p data-i="t1_p">Open-source engine for the index: inventories, Monte Carlo uncertainty, co-product rules, benchmarks and classes. Code under MIT, data under CC BY 4.0.</p></div>
+    <div class="card"><div class="panel screen"><div><img src="/assets/img/plant.webp" alt="" loading="lazy" width="2560" height="1240"></div></div><span class="tag" data-i="t2_s">Pilot</span><h3 data-i="t2_h">CarbonPortrait app</h3><p data-i="t2_p">A multilingual decision dashboard for plant and commercial managers: monitoring, scenarios, abatement options and evidence reports.</p></div>
+    <div class="card"><div class="panel"><img src="/assets/img/tool_lca.svg" alt="" loading="lazy"></div><span class="tag" data-i="t3_s">Studies</span><h3 data-i="t3_h">LCA and exergy assessments</h3><p data-i="t3_p">Plant-level life cycle and exergy analyses that locate where carbon and useful energy are lost, and what to fix first.</p></div>
   </div>
 </div></section>
 
@@ -99,6 +119,7 @@
   <p class="eyebrow" data-i="wn_k">Why now</p>
   <h2 class="huge" data-i="wn_h">Carbon content is becoming a price</h2>
   <div class="cols"><p data-i="wn_p1">Since January 2026 the EU's Carbon Border Adjustment Mechanism prices the embedded emissions of imported ammonia, urea and other fertilisers. Importers who cannot document actual emissions pay on conservative default values.</p><p data-i="wn_p2">Buyers in Japan, Korea and Europe are setting carbon-intensity thresholds for low-carbon ammonia. Producers who can measure, verify and improve their carbon intensity keep their markets.</p></div>
+  <div class="cta"><a class="btn ghost" href="/cbam-ammonia-urea.html" data-i="cp_more">Guide: CBAM for ammonia and urea</a></div>
 </div></section>
 
 <section class="band grey" id="team"><div class="wrap">
@@ -106,7 +127,7 @@
   <h2 data-i="te_title">The people behind CarbonPortrait</h2>
   <div class="people stagger">
     <article class="person">
-      <img src="assets/pouria.jpg" alt="Dr. Pouria Javaheri" width="160" height="160" loading="lazy">
+      <img src="/assets/pouria.jpg" alt="Dr. Pouria Javaheri" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="te_h">Dr. Pouria Javaheri</h3>
         <div class="role" data-i="te_r">Founder and lead researcher</div>
@@ -115,7 +136,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/rafiee.jpg" alt="Dr. Shahin Rafiee" width="160" height="160" loading="lazy">
+      <img src="/assets/rafiee.jpg" alt="Dr. Shahin Rafiee" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="sr_h">Dr. Shahin Rafiee</h3>
         <div class="role" data-i="sr_r">Scientific supervisor</div>
@@ -124,7 +145,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/aghbashlo.jpg" alt="Dr. Mortaza Aghbashlo" width="160" height="160" loading="lazy">
+      <img src="/assets/aghbashlo.jpg" alt="Dr. Mortaza Aghbashlo" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="ma_h">Dr. Mortaza Aghbashlo</h3>
         <div class="role" data-i="ma_r">Scientific supervisor</div>
@@ -133,7 +154,7 @@
       </div>
     </article>
     <article class="person">
-      <img src="assets/kardar.jpg" alt="Dr. Saeid Kardar" width="160" height="160" loading="lazy">
+      <img src="/assets/kardar.jpg" alt="Dr. Saeid Kardar" width="160" height="160" loading="lazy">
       <div>
         <h3 data-i="sk_h">Dr. Saeid Kardar</h3>
         <div class="role" data-i="sk_r">Scientific advisor</div>
@@ -153,10 +174,9 @@
 
 <footer class="foot"><div class="wrap">
   <span dir="ltr">© 2026 CarbonPortrait</span>
-  <div class="links"><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
+  <div class="links"><a href="/cbam-ammonia-urea.html" data-i="cp_more">Guide: CBAM for ammonia and urea</a><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
 </div></footer>
 
-<script src="assets/i18n.js"></script>
-<script src="assets/motion.js"></script>
+<script src="/assets/motion.js"></script>
 </body>
 </html>

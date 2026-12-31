@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--head-->
+<title>CBAM del amoníaco y la urea: cómo se calcula | CarbonPortrait</title>
+<meta name="description" content="Qué emisiones cuenta el CBAM en el amoníaco y la urea, por qué no se descuenta el CO2 de la urea, datos reales o valores por defecto y qué preparar.">
+<link rel="canonical" href="https://carbonportrait.com/es/cbam-ammonia-urea.html">
+<link rel="alternate" hreflang="en" href="https://carbonportrait.com/cbam-ammonia-urea.html">
+<link rel="alternate" hreflang="es" href="https://carbonportrait.com/es/cbam-ammonia-urea.html">
+<link rel="alternate" hreflang="fa" href="https://carbonportrait.com/fa/cbam-ammonia-urea.html">
+<link rel="alternate" hreflang="x-default" href="https://carbonportrait.com/cbam-ammonia-urea.html">
+<meta property="og:site_name" content="CarbonPortrait">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://carbonportrait.com/es/cbam-ammonia-urea.html">
+<meta property="og:title" content="CBAM del amoníaco y la urea: cómo se calcula | CarbonPortrait">
+<meta property="og:description" content="Qué emisiones cuenta el CBAM en el amoníaco y la urea, por qué no se descuenta el CO2 de la urea, datos reales o valores por defecto y qué preparar.">
+<meta property="og:image" content="https://carbonportrait.com/assets/og/cbam-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cómo se calcula el CBAM del amoníaco y la urea">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://carbonportrait.com/#organization","name":"CarbonPortrait","url":"https://carbonportrait.com/","logo":"https://carbonportrait.com/assets/logo-512.png","sameAs":["https://github.com/carbontwin-lab"],"founder":{"@type":"Person","name":"Pouria Javaheri","sameAs":["https://www.linkedin.com/in/pouriajavaheri","https://scholar.google.com/citations?user=QB3zin8AAAAJ"]}},{"@type":"Article","headline":"Cómo se calcula el CBAM del amoníaco y la urea","description":"Qué emisiones cuenta el CBAM en el amoníaco y la urea, por qué no se descuenta el CO2 de la urea, datos reales o valores por defecto y qué preparar.","inLanguage":"es","mainEntityOfPage":"https://carbonportrait.com/es/cbam-ammonia-urea.html","image":"https://carbonportrait.com/assets/og/cbam-es.jpg","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@id":"https://carbonportrait.com/#organization"},"publisher":{"@id":"https://carbonportrait.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CarbonPortrait","item":"https://carbonportrait.com/es/"},{"@type":"ListItem","position":2,"name":"Cómo se calcula el CBAM del amoníaco y la urea","item":"https://carbonportrait.com/es/cbam-ammonia-urea.html"}]}]}</script>
+<!--/head-->
+<meta name="claude:search" content="Guide page of CarbonPortrait: how the EU carbon border charge (CBAM) counts the emissions of ammonia and urea, what differs from a product carbon footprint, and what plants inside and outside the EU should prepare. In English, Spanish and Persian, light and dark.">
+<link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Vazirmatn:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>{const r=document.documentElement;r.classList.add("js");try{const t=localStorage.getItem("ct-theme");if(t)r.dataset.theme=t}catch(e){}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/es/"><img src="/assets/mark.svg" alt="" width="22" height="22"><span>CarbonPortrait</span></a>
+  <nav class="nav" id="nav" aria-label="Principal" data-a="main">
+    <a href="/es/#approach" data-i="nav_approach">Enfoque</a>
+    <a href="/es/cipher.html" data-i="nav_cipher">Índice CIPHER</a>
+    <a href="/es/#tools" data-i="nav_tools">Herramientas</a>
+    <a href="/es/#team" data-i="nav_team">Equipo</a>
+    <a href="#contact" data-i="nav_contact">Contacto</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma" data-a="lang"><a href="/cbam-ammonia-urea.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="/es/cbam-ammonia-urea.html" hreflang="es" lang="es" title="Español" data-lang="es" aria-current="true">ES</a><a href="/fa/cbam-ammonia-urea.html" hreflang="fa" lang="fa" title="فارسی" data-lang="fa">فا</a></div>
+  <button class="mode" type="button" aria-pressed="false" aria-label="Modo oscuro" data-a="dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú" data-a="menu"><i></i><i></i></button>
+</div></header>
+
+<main>
+<article class="article"><div class="wrap">
+  <p class="eyebrow" data-i="gd_tag">Guía</p>
+  <h1 data-i="gd_h">Cómo se calcula el CBAM del amoníaco y la urea</h1>
+  <p class="lead" data-i="gd_p">Qué emisiones cuentan, qué ocurre con el CO2 de la urea y por qué esta cifra no es la huella de carbono del producto.</p>
+  <p class="note" data-i="gd_upd">Actualizado el 31 de diciembre de 2026</p>
+
+  <h2 data-i="g1_h">Quién paga y cuándo</h2>
+  <p data-i="g1_p">El Mecanismo de Ajuste en Frontera por Carbono (CBAM) de la UE tiene un coste económico desde el 1 de enero de 2026. Paga el importador, no la planta, pero los datos de emisiones proceden de la planta. Los certificados se venden a partir del 1 de febrero de 2027 y la primera declaración, sobre las importaciones de 2026, vence el 30 de septiembre de 2027. Quien importa menos de 50 toneladas al año de mercancías incluidas queda exento; este umbral no se aplica al hidrógeno ni a la electricidad.</p>
+  <p data-i="g1_p2">Están incluidos el amoníaco, la urea, el ácido nítrico y la mayoría de los fertilizantes nitrogenados. El metanol no figura en la lista a finales de 2026.</p>
+
+  <h2 data-i="g2_h">Qué emisiones cuentan</h2>
+  <ul class="ticks">
+    <li data-i="g2_1">Las emisiones directas de la planta: todos los combustibles, tanto si dan calor como si son materia prima, y la depuración de los gases de combustión.</li>
+    <li data-i="g2_2">Las emisiones indirectas de la electricidad consumida. En los fertilizantes también cuentan, a diferencia del acero y el aluminio.</li>
+    <li data-i="g2_3">Las emisiones incorporadas de los precursores; en la urea, sobre todo el amoníaco.</li>
+  </ul>
+  <p data-i="g2_n">Para el amoníaco y la urea, la base del cálculo es el nitrógeno que contiene el producto, no la masa del producto.</p>
+
+  <h2 data-i="g3_h">El CO2 que consume la urea no se descuenta</h2>
+  <p data-i="g3_p">Una planta de urea consume CO2 de la planta de amoníaco, y muchos cálculos lo restan. El CBAM no lo hace. La guía de la Comisión lo considera emitido, porque la urea no lo retiene de forma permanente. El CO2 generado en la producción de amoníaco se atribuye al amoníaco, y el CO2 recibido de otra instalación cuenta en la planta de urea, salvo que ya se haya contado en origen.</p>
+
+  <h2 data-i="g4_h">Datos reales o valores por defecto</h2>
+  <p data-i="g4_p">El importador puede usar los datos reales de la planta o los valores por defecto que la Comisión publica por país. En los fertilizantes, esos valores llevan un recargo del 1 %; en otras mercancías es del 10 % en 2026 y sube al 30 % en 2028. Por eso, para una planta de fertilizantes, la ventaja de los datos reales viene de funcionar mejor que el valor por defecto, no de evitar un recargo.</p>
+  <p data-i="g4_p2">Los datos reales debe comprobarlos un verificador acreditado que, en principio, visita la planta en persona.</p>
+
+  <h2 data-i="g5_h">No es la huella de carbono del producto</h2>
+  <p data-i="g5_p">El error más habitual es comunicar una cifra en lugar de la otra.</p>
+  <div class="table"><table>
+    <thead><tr><td></td><th scope="col" data-i="g5_c1">CBAM</th><th scope="col" data-i="g5_c2">Huella de la cuna a la puerta</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-i="g5_r1">Extracción y transporte del gas natural</th><td data-i="g5_a1">No cuenta</td><td data-i="g5_b1">Cuenta</td></tr>
+      <tr><th scope="row" data-i="g5_r2">Base</th><td data-i="g5_a2">Nitrógeno del producto</td><td data-i="g5_b2">Por lo general, un kilogramo o una tonelada de producto</td></tr>
+      <tr><th scope="row" data-i="g5_r3">Uso</th><td data-i="g5_a3">Declaración del importador</td><td data-i="g5_b3">Preguntas de los compradores, comparación con otros productores, plan de reducción</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 data-i="g6_h">Si su planta está en la UE</h2>
+  <p data-i="g6_p">Su producto no paga el CBAM, porque la planta ya está en el régimen de comercio de derechos de emisión (RCDE UE). Pero la asignación gratuita para las mercancías del CBAM se retira por etapas, de modo que la intensidad de carbono cuesta más cada año.</p>
+  <div class="table"><table class="years">
+    <thead><tr><th scope="col" data-i="g6_c1">Año</th><th scope="col" data-i="g6_c2">Asignación gratuita que se mantiene</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">2026</th><td><i style="--w:97.5%"></i>97,5 %</td></tr>
+      <tr><th scope="row">2027</th><td><i style="--w:95%"></i>95 %</td></tr>
+      <tr><th scope="row">2028</th><td><i style="--w:90%"></i>90 %</td></tr>
+      <tr><th scope="row">2029</th><td><i style="--w:77.5%"></i>77,5 %</td></tr>
+      <tr><th scope="row">2030</th><td><i style="--w:51.5%"></i>51,5 %</td></tr>
+      <tr><th scope="row">2031</th><td><i style="--w:39%"></i>39 %</td></tr>
+      <tr><th scope="row">2032</th><td><i style="--w:26.5%"></i>26,5 %</td></tr>
+      <tr><th scope="row">2033</th><td><i style="--w:14%"></i>14 %</td></tr>
+      <tr><th scope="row">2034</th><td><i style="--w:0%"></i>0 %</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note" data-i="g6_n">Es el calendario de la ley vigente. En julio de 2026 la Comisión propuso una retirada más lenta a partir de 2028, que todavía no se ha aprobado.</p>
+
+  <h2 data-i="g7_h">Qué debe preparar</h2>
+  <ul class="ticks">
+    <li data-i="g7_1">Los límites de cada proceso por separado: amoníaco, urea, vapor y electricidad.</li>
+    <li data-i="g7_2">El consumo mensual de combustibles y materias primas, con su poder calorífico, su factor de emisión y la fuente de cada dato.</li>
+    <li data-i="g7_3">La electricidad comprada y la generada en la planta, cada una con su factor de emisión.</li>
+    <li data-i="g7_4">El CO2 que pasa del amoníaco a la urea y el que entra o sale de la instalación.</li>
+    <li data-i="g7_5">La producción, la pureza y el contenido de nitrógeno de cada producto.</li>
+    <li data-i="g7_6">Un plan de seguimiento por escrito que el verificador pueda contrastar con la planta.</li>
+  </ul>
+
+  <h2 class="small" data-i="gd_src">Fuentes</h2>
+  <ul class="sources" lang="en" dir="ltr">
+    <li><a href="https://taxation-customs.ec.europa.eu/document/download/8fd0542b-e67d-4183-bb20-a19de510f53c_en?filename=Guidance+No.+5c+-+Sector-specific+guidance+document+on+fertilisers.pdf">European Commission, CBAM Guidance No. 5c on fertilisers</a></li>
+    <li><a href="https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en">European Commission, CBAM Questions and Answers</a></li>
+    <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502547">Implementing Regulation (EU) 2025/2547, calculation of embedded emissions</a></li>
+    <li><a href="https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)789377.html">European Parliament Research Service, free allocation schedule</a></li>
+    <li><a href="https://eurometal.net/proposed-cbam-factor-relaxation-maintains-import-risk/">Eurometal, the July 2026 proposal on free allocation</a></li>
+  </ul>
+  <p class="note" data-i="gd_n">Esta página ofrece información general y no sustituye al asesoramiento jurídico ni a una verificación. Las normas cambian: consulte el texto oficial antes de declarar.</p>
+</div></article>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2 data-i="co_h">Trabaje con nosotros</h2>
+  <p class="lead" data-i="co_p">Para colaboraciones, pilotos y acuerdos de datos, escríbanos por LinkedIn.</p>
+  <div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span dir="ltr">© 2026 CarbonPortrait</span>
+  <div class="links"><a href="/es/cbam-ammonia-urea.html" data-i="cp_more">Guía: el CBAM para el amoníaco y la urea</a><a href="https://www.linkedin.com/in/pouriajavaheri">LinkedIn</a><a href="https://github.com/carbontwin-lab">GitHub</a></div>
+</div></footer>
+<script src="/assets/motion.js"></script>
+</body>
+</html>
