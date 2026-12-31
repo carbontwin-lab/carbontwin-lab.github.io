@@ -4,7 +4,7 @@ Website of CarbonPortrait (GitHub Pages). Static HTML; the Spanish and Persian p
 
 Live at https://carbonportrait.com (set by the `CNAME` file; DNS is on Cloudflare, records "DNS only").
 
-- `index.html`, `cipher.html`, `cbam-ammonia-urea.html`, `ammonia-carbon-footprint.html`, `cbam-calculator.html`: the English pages, edited by hand (lab page, CIPHER method, two guides, CBAM calculator)
+- `index.html`, `cipher.html`, `cbam-ammonia-urea.html`, `ammonia-carbon-footprint.html`, `free-allocation-ammonia.html`, `cbam-calculator.html`: the English pages, edited by hand (lab page, CIPHER method, three guides, CBAM calculator)
 - `es/`, `fa/`, `sitemap.xml`: written by the script, never edited by hand
 - `BingSiteAuth.xml`: proves to Bing Webmaster Tools that the site is ours; keep it
 - `tools/texts.mjs`: Spanish and Persian texts, by `data-i` key; every key needs both

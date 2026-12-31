@@ -44,5 +44,14 @@ export const PAGES = {
       description: 'Calculadora gratuita: el coste del CBAM por tonelada de amoníaco o urea importada en la UE en 2026, con valores por defecto por país o datos propios.' },
     fa: { title: 'محاسبه‌گر CBAM آمونیاک و اوره، ۲۰۲۶ | CarbonPortrait', card: 'محاسبه‌گر هزینهٔ CBAM برای آمونیاک و اوره',
       description: 'محاسبه‌گر رایگان: هزینهٔ CBAM هر تن آمونیاک یا اورهٔ واردشده به اتحادیهٔ اروپا در ۲۰۲۶، با مقدار پیش‌فرض هر کشور یا دادهٔ خود کارخانه.' }
+  },
+  'free-allocation-ammonia.html': {
+    path: 'free-allocation-ammonia.html', picture: 'allocation', type: 'article', updated: '2026-12-31',
+    en: { title: 'EU ETS free allocation for ammonia plants | CarbonPortrait', card: 'What losing free allocation costs an ammonia plant',
+      description: 'EU ETS free allocation for ammonia, year by year to 2034: the 1.522 benchmark, the CBAM factor, the cost per tonne and what a plant can do now.' },
+    es: { title: 'Asignación gratuita del amoníaco en el EU ETS | CarbonPortrait', card: 'Cuánto cuesta a una planta de amoníaco perder la asignación gratuita',
+      description: 'Asignación gratuita del amoníaco en el EU ETS, año a año hasta 2034: el valor de referencia 1,522, el factor CBAM, el coste por tonelada y qué hacer.' },
+    fa: { title: 'سهمیهٔ رایگان آمونیاک در بازار کربن اروپا | CarbonPortrait', card: 'هزینهٔ حذف سهمیهٔ رایگان برای کارخانهٔ آمونیاک',
+      description: 'سهمیهٔ رایگان آمونیاک در بازار کربن اروپا، سال‌به‌سال تا ۲۰۳۴: مقدار مرجع ۱٫۵۲۲، ضریب CBAM، هزینهٔ هر تن و کارهایی که کارخانه می‌تواند بکند.' }
   }
 };
